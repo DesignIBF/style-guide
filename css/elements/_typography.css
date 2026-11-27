@@ -1,0 +1,374 @@
+html[lang^='ja'] body,
+html[lang^='zh'] body,
+html[lang^='ko'] body {
+  line-break: strict;
+  overflow-wrap: normal;
+  word-break: break-all;
+}
+
+/* Paragraphs */
+.red-text {
+  color: red;
+}
+
+p {
+  /* Paragraph */
+}
+
+/* Lists */
+
+/* Code blocks */
+
+pre {
+  overflow: auto;
+}
+
+code {
+  vertical-align: bottom;
+}
+
+/* Blockquotes */
+
+blockquote {
+  /* border-left: 2px solid; */
+  /* margin: 0 0 1.4rem; */
+  /* padding-left: 0.7rem; */
+  max-width: var(--col-6);
+}
+
+/* Horizontal rules */
+
+hr {
+  border: none;
+  border-bottom: 2px solid #ccc;
+  width:100%;
+  margin: 1rem 0 !important;
+}
+
+/* Image alt text */
+
+img {
+  font-size: 0.583rem;
+  word-break: normal;
+}
+
+/* ==========================
+   Theme Typography (merged)
+   ========================== */
+:root {
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  --line-height-120: 1.2;
+  --line-height-150: 1.5;
+}
+
+/* Base body typography */
+body {
+  font-family: 'Noto Sans', sans-serif;
+  /* font-size: 18px; */
+  font-size: 1rem;
+  color: var(--IBF-green);
+}
+
+/* Head text styling */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.subheader {
+  font-family: 'Noto Serif', serif;
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-120);
+  transition: 0.3s;
+}
+
+/* Prefer registered axis when supported; fallback to font-variation-settings */
+@supports (font-stretch: 75%) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  .subheader {
+    font-stretch: 75%;
+  }
+}
+@supports not (font-stretch: 75%) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  .subheader {
+    font-variation-settings: 'wdth' 75;
+  }
+}
+
+/* Head sizes */
+h1,
+h2.large {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+.knowledgebase-post h2 {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+}
+
+h3 {
+  font-size: 28px;
+  /* margin:0 !important; */
+}
+
+h1.white,
+h2.white,
+h3.white,
+p.white {
+  color: #fff;
+}
+
+h4,
+.subheader  {
+  font-size: 22px;
+  color: var(--IBF-pink);
+}
+
+h4.small {
+  font-size: 18px;
+}
+
+h4 > a {
+  color: var(--IBF-pink)
+}
+
+/* Intro text */
+h5,
+.intro {
+  font-size: 20px;
+  font-family: 'Noto Serif', serif;
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-150);
+}
+
+
+/* Paragraph weights */
+p {
+  line-height: var(--line-height-150);
+  /* font-weight: var(--font-weight-medium); */
+  font-weight: var(--font-weight-regular);
+  transition: 0.3s;
+}
+
+p.regular {
+  font-weight: var(--font-weight-regular);
+}
+
+p.bold {
+  font-weight: var(--font-weight-bold);
+}
+
+p.italic {
+  font-weight: var(--font-weight-regular);
+  font-style: italic;
+}
+
+/* Body size variants */
+p.small {
+  font-size: 16px;
+}
+
+p.extraSmall {
+  font-size: 14px;
+}
+
+/* Descriptions */
+p.description {
+  font-size: 14px;
+  color: var(--IBF-dark-grey);
+  font-weight: var(--font-weight-medium);
+}
+
+p.description.green {
+  color: var(--IBF-green);
+}
+
+p.description.tag {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  max-width: 20ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Figure captions */
+figcaption {
+  font-size: 12px;
+  color: var(--IBF-dark-grey);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  transition: 0.1s ease;
+  width: fit-content;
+  color: var(--IBF-green);
+  cursor: pointer;
+}
+
+a:hover {
+  cursor: pointer;
+  /* color: var(--IBF-dark-pink) */
+}
+
+a.primary {
+  color: var(--IBF-green);
+  text-decoration: underline;
+}
+
+a.primary.no-underline {
+  text-decoration: none;
+}
+
+a.primary:hover {
+  color: var(--IBF-pink);
+}
+
+a.secondary {
+  color: var(--IBF-pink);
+  text-decoration: underline;
+}
+
+a.secondary:hover {
+  color: var(--IBF-dark-pink);
+}
+
+.inactive {
+  pointer-events: none;
+  cursor: default;
+  color: #c0c0c0 !important;
+}
+
+a path {
+  transition: 0.3s;
+}
+
+#sitemap-section a {
+  color: var(--IBF-pink)
+}
+
+#sitemap-section a:hover {
+  color: var(--IBF-dark-pink);
+  text-decoration: underline;
+}
+
+#more:hover p {
+  color: var(--IBF-pink);
+}
+#more:hover path {
+  stroke: var(--IBF-pink);
+}
+
+/* Blockquotes */
+blockquote {
+  text-align: center;
+  font-family: 'Noto Serif', serif;
+  font-size: 32px;
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-120);
+  align-self: center;
+}
+
+blockquote.small {
+  font-size: 28px;
+  color: var(--IBF-pink);
+}
+
+/* Product title */
+.product-title {
+  font-family: 'Noto Serif', serif;
+  font-optical-sizing: auto;
+  font-weight: var(--font-weight-medium);
+  font-style: normal;
+  transition: 0.3s;
+  font-size: 22px;
+  line-height: var(--line-height-120);
+}
+
+@supports (font-stretch: 75%) {
+  .product-title {
+    font-stretch: 75%;
+  }
+}
+@supports not (font-stretch: 75%) {
+  .product-title {
+    font-variation-settings: 'wdth' 75;
+  }
+}
+
+/* Mobile typography tweaks */
+@media (max-width: 746px) {
+  h1 {
+    font-size: 32px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  h2.large {
+    font-size: 32px;
+  }
+  h3 {
+    font-size: 24px;
+  }
+  h4,
+  .subheader {
+    font-size: 18px;
+  }
+  h4.small {
+    font-size: 16px;
+  }
+  .intro {
+    font-size: 18px;
+  }
+  p {
+    font-size: 16px;
+  }
+  p.description {
+    font-size: 12px;
+  }
+  p.small {
+    font-size: 14px;
+  }
+  blockquote {
+    font-size: 22px;
+  }
+  blockquote.small {
+    font-size: 20px;
+  }
+  p.product-title {
+    font-size: 18px;
+  }
+}
+
+/* Card chips */
+.card-tag,
+.card-color {
+  color: var(--IBF-dark-grey);
+}
+
+/*****************************************/
+/* USP Typography                        */
+/*****************************************/
+#usp-section p.bold, #usp-section p:not(.bold)  {
+  font-size: 14px;
+}

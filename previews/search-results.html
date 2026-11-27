@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Search results preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/elements/_forms.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/templates/_search-result.css">
+<link rel="stylesheet" href="../css/components/_header.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Search results page</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Page: heading (Heading 1) "Results for ...", then an intro line (Intro style), results in groups, 32px between groups</div>
+    <div class="p-spec-line">Content width: 856px at most</div>
+    <div class="p-spec-line">Group title: 16px, Medium, uppercase, a little space between the letters (0.05em)</div>
+    <div class="p-spec-line">Group title color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+    <div class="p-spec-line">The number of results in the title is in regular weight</div>
+    <div class="p-spec-line">Results sit in a grid: as many columns as fit, each at least 250px wide, 16px between</div>
+    <div class="p-spec-line">Result box: padding 16px, radius 8px</div>
+    <div class="p-spec-line">Result box border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Inside the box, from top to bottom: type label, title, description, link address</div>
+    <div class="p-spec-line">Type label (a small pill): text and border #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Type label: 11.2px text, Medium, pill shape, padding 1.6px top/bottom - 8px left/right</div>
+    <div class="p-spec-line">Title: 20px, Medium, cut off after 2 lines</div>
+    <div class="p-spec-line">Title color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">Description: cut off after 2 lines with …</div>
+    <div class="p-spec-line">Link address: color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+    <div class="p-spec-line">The link address is cut off after 1 line</div>
+    <div class="p-spec-line">The searched word is highlighted: color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Previous / Next buttons: Tertiary buttons, centered, 16px between</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Result box border #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Result title color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+<section class="search-results-page module white">
+  <div class="container max-8 flex-column gap-1">
+    <h1>Results for "roses"</h1>
+    <p class="intro">Use the search bar to explore articles, products, and resources from iBuyFlowers.</p>
+    <div id="ibf-search-list">
+    <div class="ibf-search-results__group">
+      <h3 class="ibf-search-results__group-heading">Categories <span class="ibf-search-results__group-count">(3)</span></h3>
+      <div class="ibf-search-results__group-grid">
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title"><span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Category</span>
+        </div>
+        <p class="ibf-search-results__description">Order bulk roses wholesale — farm-direct freshness, 100+ varieties, nationwide delivery. Perfect for weddings, events &amp; florists. Shop iBuyFlowers.… Buy Bulk…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/flowers/categories/roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Garden <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Category</span>
+        </div>
+        <p class="ibf-search-results__description">Order bulk garden roses wholesale — farm-direct freshness, 100+ varieties, nationwide delivery. Perfect for weddings, events &amp; florists. Shop iBuyFlowers.… B…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/flowers/categories/garden-roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Spray <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Category</span>
+        </div>
+        <p class="ibf-search-results__description">Buy bulk spray roses wholesale — Majolika, Floreana, Lydia and more. Multiple blooms per stem, farm-direct freshness, nationwide delivery for florists and ev…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/flowers/categories/spray-roses</p>
+      </a>
+      </div>
+    </div>
+    <div class="ibf-search-results__group">
+      <h3 class="ibf-search-results__group-heading">Farms <span class="ibf-search-results__group-count">(2)</span></h3>
+      <div class="ibf-search-results__group-grid">
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Nevado <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Farm</span>
+        </div>
+        <p class="ibf-search-results__description">Founded in 1997, Nevado Roses is one of Ecuador’s most respected premium rose growers and exporters. With 49 hectares of fertile land across the Cotopaxi pro…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/farms/country/farm-details/nevado-roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Equator <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Farm</span>
+        </div>
+        <p class="ibf-search-results__description">Founded in 1994, Equator Roses has grown into the largest family-owned, multi-farm operation in Ecuador. A vertically integrated company built on a commitmen…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/farms/country/farm-details/equator-roses</p>
+      </a>
+      </div>
+    </div>
+    <div class="ibf-search-results__group">
+      <h3 class="ibf-search-results__group-heading">Blogs <span class="ibf-search-results__group-count">(2)</span></h3>
+      <div class="ibf-search-results__group-grid">
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">The Real Journey of Your Valentine&#x27;s Day <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Blog</span>
+        </div>
+        <p class="ibf-search-results__description">Ibuyflowers provides the freshest farm-direct valentine roses you can find for the best competitive prices! Read how we go to work to deliver your roses!… Ta…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/education/blogs/the-journey-of-your-wholesale-valentine-roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Types of Red <span class="hs-search-highlight">Roses</span>: Best Varieties with Names &amp; Photos — Dark Red, Bright Red &amp; Classic</h4>
+          <span class="ibf-search-results__badge">Blog</span>
+        </div>
+        <p class="ibf-search-results__description">Red roses have long been symbols of love, passion, and timeless beauty. Whether for an anniversary, Valentine’s Day, or an unexpected surprise, red roses nev…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/education/blogs/red-roses</p>
+      </a>
+      </div>
+    </div>
+    </div>
+    <div class="ibf-search-results__pagination">
+      <a href="#" class="btn btn-tertiary">Previous</a>
+      <a href="#" class="btn btn-tertiary">Next</a>
+    </div>
+  </div>
+</section>
+  <div class="p-example-label">Mobile (one column)</div>
+  <div class="p-mobile-frame">
+<section class="search-results-page module white">
+  <div class="container max-8 flex-column gap-1">
+    <h1>Results for "roses"</h1>
+    <p class="intro">Use the search bar to explore articles, products, and resources from iBuyFlowers.</p>
+    <div id="ibf-search-list">
+    <div class="ibf-search-results__group">
+      <h3 class="ibf-search-results__group-heading">Categories <span class="ibf-search-results__group-count">(3)</span></h3>
+      <div class="ibf-search-results__group-grid">
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title"><span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Category</span>
+        </div>
+        <p class="ibf-search-results__description">Order bulk roses wholesale — farm-direct freshness, 100+ varieties, nationwide delivery. Perfect for weddings, events &amp; florists. Shop iBuyFlowers.… Buy Bulk…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/flowers/categories/roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Garden <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Category</span>
+        </div>
+        <p class="ibf-search-results__description">Order bulk garden roses wholesale — farm-direct freshness, 100+ varieties, nationwide delivery. Perfect for weddings, events &amp; florists. Shop iBuyFlowers.… B…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/flowers/categories/garden-roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Spray <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Category</span>
+        </div>
+        <p class="ibf-search-results__description">Buy bulk spray roses wholesale — Majolika, Floreana, Lydia and more. Multiple blooms per stem, farm-direct freshness, nationwide delivery for florists and ev…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/flowers/categories/spray-roses</p>
+      </a>
+      </div>
+    </div>
+    <div class="ibf-search-results__group">
+      <h3 class="ibf-search-results__group-heading">Farms <span class="ibf-search-results__group-count">(2)</span></h3>
+      <div class="ibf-search-results__group-grid">
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Nevado <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Farm</span>
+        </div>
+        <p class="ibf-search-results__description">Founded in 1997, Nevado Roses is one of Ecuador’s most respected premium rose growers and exporters. With 49 hectares of fertile land across the Cotopaxi pro…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/farms/country/farm-details/nevado-roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Equator <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Farm</span>
+        </div>
+        <p class="ibf-search-results__description">Founded in 1994, Equator Roses has grown into the largest family-owned, multi-farm operation in Ecuador. A vertically integrated company built on a commitmen…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/farms/country/farm-details/equator-roses</p>
+      </a>
+      </div>
+    </div>
+    <div class="ibf-search-results__group">
+      <h3 class="ibf-search-results__group-heading">Blogs <span class="ibf-search-results__group-count">(2)</span></h3>
+      <div class="ibf-search-results__group-grid">
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">The Real Journey of Your Valentine&#x27;s Day <span class="hs-search-highlight">Roses</span></h4>
+          <span class="ibf-search-results__badge">Blog</span>
+        </div>
+        <p class="ibf-search-results__description">Ibuyflowers provides the freshest farm-direct valentine roses you can find for the best competitive prices! Read how we go to work to deliver your roses!… Ta…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/education/blogs/the-journey-of-your-wholesale-valentine-roses</p>
+      </a>
+      <a class="ibf-search-results__item" href="#">
+        <div class="ibf-search-results__title-row">
+          <h4 class="ibf-search-results__title">Types of Red <span class="hs-search-highlight">Roses</span>: Best Varieties with Names &amp; Photos — Dark Red, Bright Red &amp; Classic</h4>
+          <span class="ibf-search-results__badge">Blog</span>
+        </div>
+        <p class="ibf-search-results__description">Red roses have long been symbols of love, passion, and timeless beauty. Whether for an anniversary, Valentine’s Day, or an unexpected surprise, red roses nev…</p>
+        <p class="ibf-search-results__url">https://www.ibuyflowers.com/education/blogs/red-roses</p>
+      </a>
+      </div>
+    </div>
+    </div>
+    <div class="ibf-search-results__pagination">
+      <a href="#" class="btn btn-tertiary">Previous</a>
+      <a href="#" class="btn btn-tertiary">Next</a>
+    </div>
+  </div>
+</section>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Search suggestions (dropdown under the search bar)</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Appears right under the search bar while typing (up to 6 results plus a last line)</div>
+    <div class="p-spec-line">Panel: white, radius 32px, padding 8px, 8px of space under the search bar</div>
+    <div class="p-spec-line">Panel border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Each line: radius 32px, padding 16px, title on the left (cut off after 2 lines) and type label on the right</div>
+    <div class="p-spec-line">Type label: text and border #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Type label: 11.2px, Medium, pill shape, 1px border</div>
+    <div class="p-spec-line">Last line: "See all results for ..." in bold</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Line background #F5F0F0 (--IBF-dark-cream) <button class="p-copy-btn" data-copy="#F5F0F0">Copy</button></div>
+  </div>
+  <div class="p-example-label">Typing "roses" in the header search</div>
+  <div class="p-search-demo-wrap">
+<div class="ibf-header-top">
+  <div class="ibf-header-inner">
+    <div class="ibf-search-group ibf-search-desktop p-search-demo">
+      <div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg>
+        <div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" value="roses" aria-label="Search"></form></div></div>
+      </div>
+      <ul class="ibf-search-suggestions">
+        <li class="ibf-search-suggestions__item"><a class="ibf-search-suggestions__link" href="#"><span class="ibf-search-suggestions__title">Roses</span><span class="ibf-search-suggestions__badge">Category</span></a></li>
+        <li class="ibf-search-suggestions__item"><a class="ibf-search-suggestions__link" href="#"><span class="ibf-search-suggestions__title">Garden Roses</span><span class="ibf-search-suggestions__badge">Category</span></a></li>
+        <li class="ibf-search-suggestions__item"><a class="ibf-search-suggestions__link" href="#"><span class="ibf-search-suggestions__title">Spray Roses</span><span class="ibf-search-suggestions__badge">Category</span></a></li>
+        <li class="ibf-search-suggestions__item"><a class="ibf-search-suggestions__link" href="#"><span class="ibf-search-suggestions__title">Nevado Roses</span><span class="ibf-search-suggestions__badge">Farm</span></a></li>
+        <li class="ibf-search-suggestions__item"><a class="ibf-search-suggestions__link" href="#"><span class="ibf-search-suggestions__title">The Real Journey of Your Valentine's Day Roses</span><span class="ibf-search-suggestions__badge">Blog</span></a></li>
+        <li class="ibf-search-suggestions__footer"><a href="#">See all results for "roses"</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

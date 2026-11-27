@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Header preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/elements/_forms.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/components/_header.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Header: desktop</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Bottom line of the header: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Top row background #F7F0F2 (--IBF-light-pink) <button class="p-copy-btn" data-copy="#F7F0F2">Copy</button></div>
+    <div class="p-spec-line">Top row padding: 16px top/bottom - 32px left/right</div>
+    <div class="p-spec-line">Logo on the left, 196px wide at most</div>
+    <div class="p-spec-line">Search in the middle: a fully rounded pill (white), 636px wide at most, pink magnifier icon on the left</div>
+    <div class="p-spec-line">Search placeholder text color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+    <div class="p-spec-line">Search text: Noto Serif - Medium</div>
+    <div class="p-spec-line">Buttons on the right: Header button ("Sign Up") and Primary button ("Log In"), 8px between (see Buttons)</div>
+    <div class="p-spec-line">Menu row (below): padding 16px top/bottom - 32px left and 40px right</div>
+    <div class="p-spec-line">Links on the left: Flowers, Colors, Farms, States, Education. On the right: About, Careers, Contact</div>
+    <div class="p-spec-line">Links: 16px, Medium (500), 32px between</div>
+    <div class="p-spec-line">Link color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Link color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+<header class="ibf-header">
+  <div class="ibf-header-top">
+    <div class="ibf-header-inner">
+      <div class="ibf-header-left logo-img max-2"><a href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/ibf-logo-pink.png" class="hs-image-widget" style="height:auto;width:347px" alt="ibuyflowers"></a></div>
+      <div class="ibf-search-group ibf-search-desktop"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <div class="flex-row gap-5"><a href="#" class="btn btn-header">Sign Up</a><a href="#" class="btn btn-primary">Log In</a></div>
+    </div>
+  </div>
+  <div class="ibf-header-bottom">
+    <div class="ibf-header-inner">
+      <nav class="ibf-header-nav ibf-header-nav-left"><a href="#">Flowers</a><a href="#">Colors</a><a href="#">Farms</a><a href="#">States</a><a href="#">Education</a></nav>
+      <nav class="ibf-header-nav ibf-header-nav-right"><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a></nav>
+    </div>
+  </div>
+  <div class="ibf-header-search-row">
+    <div class="ibf-header-inner">
+      <div class="ibf-search-group"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <button class="menu-toggle" aria-label="Toggle menu">Menu</button>
+    </div>
+  </div>
+</header>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Header: tablet (747px wide or smaller)</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">The search leaves the top row and moves to its own row under the menu</div>
+    <div class="p-spec-line">The pill gets a 1px solid #D9D9D9 border <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">All rows: padding 16px. The menu row has 16px on top and 24px on the sides, none below</div>
+    <div class="p-spec-line">Space between menu links: 20px</div>
+    <div class="p-spec-line">The Menu button is not shown yet</div>
+  </div>
+  <div class="p-example-label">Tablet</div>
+<div class="p-header-tablet">
+<header class="ibf-header">
+  <div class="ibf-header-top">
+    <div class="ibf-header-inner">
+      <div class="ibf-header-left logo-img max-2"><a href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/ibf-logo-pink.png" class="hs-image-widget" style="height:auto;width:347px" alt="ibuyflowers"></a></div>
+      <div class="ibf-search-group ibf-search-desktop"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <div class="flex-row gap-5"><a href="#" class="btn btn-header">Sign Up</a><a href="#" class="btn btn-primary">Log In</a></div>
+    </div>
+  </div>
+  <div class="ibf-header-bottom">
+    <div class="ibf-header-inner">
+      <nav class="ibf-header-nav ibf-header-nav-left"><a href="#">Flowers</a><a href="#">Colors</a><a href="#">Farms</a><a href="#">States</a><a href="#">Education</a></nav>
+      <nav class="ibf-header-nav ibf-header-nav-right"><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a></nav>
+    </div>
+  </div>
+  <div class="ibf-header-search-row">
+    <div class="ibf-header-inner">
+      <div class="ibf-search-group"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <button class="menu-toggle" aria-label="Toggle menu">Menu</button>
+    </div>
+  </div>
+</header>
+</div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Header: mobile (637px wide or smaller)</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">The menu row is hidden. The Menu button appears next to the search</div>
+    <div class="p-spec-line">Menu button background #F7F0F2 (--IBF-light-pink) <button class="p-copy-btn" data-copy="#F7F0F2">Copy</button></div>
+    <div class="p-spec-line">Menu button: fully rounded pill, padding 16px top/bottom - 24px left/right, text "Menu"</div>
+    <div class="p-spec-line">Menu button border: 1px solid #F7F0F2 (--IBF-light-pink) <button class="p-copy-btn" data-copy="#F7F0F2">Copy</button></div>
+    <div class="p-spec-group">Menu open</div>
+    <div class="p-spec-line">The Menu button gets a transparent background and a 1px solid border #0C331F <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">A white panel opens under the header with all links as boxes, 8px between</div>
+    <div class="p-spec-line">Each link: 16px, Medium (500), padding 16px top/bottom - 24px left/right, 1px solid #D9D9D9 border, radius 8px</div>
+    <div class="p-spec-line">Hover on a link: border turns #0C331F <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+  </div>
+  <div class="p-example-label">Mobile, menu closed</div>
+<div class="p-header-mobile">
+<header class="ibf-header">
+  <div class="ibf-header-top">
+    <div class="ibf-header-inner">
+      <div class="ibf-header-left logo-img max-2"><a href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/ibf-logo-pink.png" class="hs-image-widget" style="height:auto;width:347px" alt="ibuyflowers"></a></div>
+      <div class="ibf-search-group ibf-search-desktop"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <div class="flex-row gap-5"><a href="#" class="btn btn-header">Sign Up</a><a href="#" class="btn btn-primary">Log In</a></div>
+    </div>
+  </div>
+  <div class="ibf-header-bottom">
+    <div class="ibf-header-inner">
+      <nav class="ibf-header-nav ibf-header-nav-left"><a href="#">Flowers</a><a href="#">Colors</a><a href="#">Farms</a><a href="#">States</a><a href="#">Education</a></nav>
+      <nav class="ibf-header-nav ibf-header-nav-right"><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a></nav>
+    </div>
+  </div>
+  <div class="ibf-header-search-row">
+    <div class="ibf-header-inner">
+      <div class="ibf-search-group"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <button class="menu-toggle" aria-label="Toggle menu">Menu</button>
+    </div>
+  </div>
+  <nav class="ibf-header-nav-mobile">
+    <a href="#">Flowers</a><a href="#">Colors</a><a href="#">Farms</a><a href="#">States</a><a href="#">Education</a><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a>
+  </nav>
+</header>
+</div>
+</div>
+
+<div class="p-row">
+  <div class="p-example-label">Mobile, menu open</div>
+  <div class="p-header-mobile p-header-open">
+<header class="ibf-header">
+  <div class="ibf-header-top">
+    <div class="ibf-header-inner">
+      <div class="ibf-header-left logo-img max-2"><a href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/ibf-logo-pink.png" class="hs-image-widget" style="height:auto;width:347px" alt="ibuyflowers"></a></div>
+      <div class="ibf-search-group ibf-search-desktop"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <div class="flex-row gap-5"><a href="#" class="btn btn-header">Sign Up</a><a href="#" class="btn btn-primary">Log In</a></div>
+    </div>
+  </div>
+  <div class="ibf-header-bottom">
+    <div class="ibf-header-inner">
+      <nav class="ibf-header-nav ibf-header-nav-left"><a href="#">Flowers</a><a href="#">Colors</a><a href="#">Farms</a><a href="#">States</a><a href="#">Education</a></nav>
+      <nav class="ibf-header-nav ibf-header-nav-right"><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a></nav>
+    </div>
+  </div>
+  <div class="ibf-header-search-row">
+    <div class="ibf-header-inner">
+      <div class="ibf-search-group"><div class="ibf-header-search"><svg class="search-icon" width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M63.0769 58.5969L41.0215 36.5415C43.9138 32.7262 45.6246 27.9631 45.6246 22.8062C45.6246 10.2154 35.4092 0 22.8062 0C10.2031 0 0 10.2154 0 22.8062C0 35.3969 10.2154 45.6246 22.8062 45.6246C27.9631 45.6246 32.7262 43.9138 36.5415 41.0215L58.5969 63.0769C59.2123 63.6923 60.0246 64 60.8369 64C61.6492 64 62.4492 63.6923 63.0769 63.0769C64.3077 61.8338 64.3077 59.8277 63.0769 58.5969ZM5.07077 22.8062C5.07077 13.0338 13.0338 5.07077 22.8062 5.07077C32.5785 5.07077 40.5538 13.0338 40.5538 22.8062C40.5538 32.5785 32.5908 40.5538 22.8062 40.5538C13.0215 40.5538 5.07077 32.5908 5.07077 22.8062Z" fill="currentColor"/></svg><div class="hs-search-field"><div class="hs-search-field__bar"><form onsubmit="return false"><input type="text" class="hs-search-field__input" aria-label="Search" placeholder="Search flowers..."></form></div></div></div></div>
+      <button class="menu-toggle active" aria-label="Toggle menu">Menu</button>
+    </div>
+  </div>
+  <nav class="ibf-header-nav-mobile active">
+    <a href="#">Flowers</a><a href="#">Colors</a><a href="#">Farms</a><a href="#">States</a><a href="#">Education</a><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a>
+  </nav>
+</header>
+  </div>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

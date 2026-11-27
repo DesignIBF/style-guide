@@ -1,0 +1,110 @@
+/*****************************************/
+/* FAQ Styling         */
+/*****************************************/
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--IBF-medium-grey);
+  transition: 0.3s ease;
+  padding: 1.5em;
+  display: flex;
+  flex-direction: column;
+  gap: 0em;
+  border-radius: 0.5em;
+}
+
+.faq-item:hover {
+  border: 1px solid var(--IBF-dark-grey);
+  cursor: pointer;
+}
+
+.faq-item path,
+.faq-item h3 {
+  transition: 0.3s ease;
+}
+
+/* .faq-item:hover h3 {
+  color: var(--IBF-pink);
+} */
+
+.faq-item:hover path {
+  stroke: var(--IBF-pink);
+}
+
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faq-item.open {
+  gap: 0.5em;
+}
+
+.faq-item.open .answer {
+  max-height: 500px; /* Large enough to fit content */
+  transition: max-height 0.3s ease;
+}
+
+.faq-item svg {
+  height: 40px;
+  transform: rotate(0deg);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* Rotate the SVG when the answer is open */
+.faq-item.open svg {
+  transform: rotate(-180deg);
+  transition: transform 0.3s ease;
+}
+
+/* Change arrow color when open */
+.faq-item.open path {
+  stroke: var(--IBF-pink); /* Change arrow to pink */
+  transition: stroke 0.3s ease;
+}
+
+.answer > a {
+  z-index: 10;
+  color: var(--IBF-pink);
+  text-decoration: underline;
+  transition: 0.3s ease;
+}
+
+.answer > a:hover {
+  color: var(--IBF-dark-pink);
+}
+
+#faq-section ul {
+  list-style: inside !important;
+}
+
+li {
+  padding-left: 0 !important;
+}
+
+#faq-section a {
+  color: var(--IBF-pink);
+}
+
+#faq-section a:hover {
+  /* text-decoration: underline; */
+}
+
+.faq-wrap {
+  flex-wrap: none;
+}
+
+.faq-item svg {
+  width: 40px; /* consistent icon width */
+  height: 40px; /* consistent icon height */
+  flex-shrink: 0; /* prevents resizing in flex container */
+  display: block; /* removes inline gap */
+}
+
+@media (max-width: 966px) {
+  .faq-wrap {
+    flex-wrap: wrap;
+  }
+}

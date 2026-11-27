@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cards — iBuyFlowers Style Guide</title>
+<link rel="stylesheet" href="assets/guide.css">
+</head>
+<body class="sg-body">
+
+<button class="sg-nav-toggle" type="button">☰ Categories</button>
+
+<div class="sg-shell">
+  <nav class="sg-sidebar">
+    <div class="sg-brand">
+      <span class="sg-brand-mark">iBuyFlowers</span>
+      <span class="sg-brand-sub">Style Guide</span>
+    </div>
+    <div id="sg-sidebar-mount"></div>
+  </nav>
+
+  <main class="sg-main">
+    <header class="sg-page-header">
+      <div class="sg-eyebrow">Components</div>
+      <h1>Cards</h1>
+      <p>Every card used on the site, from <code>components/_cards.css</code>. Hover over a card to see how it reacts.</p>
+    </header>
+
+    <section class="sg-section" id="which-card">
+      <h2>Which card should I use?</h2>
+      <p class="sg-section-desc">Several cards look almost the same. This is how to tell them apart:</p>
+      <ul class="sg-guide-list">
+        <li><strong>States, Farm and Blog cards</strong> are the same card (image on top, text below). Only the text differs: States has just a title, Farm adds the country, Blog adds the tags.</li>
+        <li><strong>Flower / Product card</strong> is one card. The image sits inside the card with a small margin, and there is a color pill. Depending on the page, it shows a price, or an availability line and "View details →", under the title.</li>
+        <li><strong>Image cards vs. Flower/Product cards:</strong> in States, Farm and Blog the image touches the edges of the card. In the Flower / Product card the image has a margin around it.</li>
+        <li><strong>City card</strong> has no image at all, just a title.</li>
+        <li><strong>Sales rep and Category cards</strong> are one-offs and don't look like the others.</li>
+      </ul>
+    </section>
+
+    <section class="sg-section" id="card-types">
+      <h2>All cards</h2>
+      <div class="sg-source-tag">components/_cards.css</div>
+
+      <div class="sg-frame-wrap">
+        <iframe class="sg-preview" src="previews/cards.html" title="Cards preview" scrolling="no"></iframe>
+      </div>
+    </section>
+
+    <section class="sg-section" id="card-rows">
+      <h2>Cards in a row</h2>
+      <p class="sg-section-desc">Cards are never used alone. They sit in a row or a grid. Most rows use grid (equal columns). Category cards use flex (a row that scrolls sideways).</p>
+      <div class="sg-source-tag">components/_cards.css</div>
+
+      <div class="sg-frame-wrap">
+        <iframe class="sg-preview" src="previews/cards-layout.html" title="Cards in a row preview" scrolling="no"></iframe>
+      </div>
+    </section>
+
+    <div class="sg-footer-note">Source: <code>ibf-theme-2025/src/css/components/_cards.css</code></div>
+  </main>
+</div>
+
+<script src="assets/nav.js"></script>
+<script src="assets/guide.js"></script>
+</body>
+</html>

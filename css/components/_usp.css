@@ -1,0 +1,94 @@
+/* USP Section */
+.usp-section {
+  padding: 1.5rem 0 !important;
+  background: var(--IBF-cream);
+  border-bottom: 2px solid var(--IBF-medium-grey);
+}
+
+/* Marquee wrapper */
+.usp-marquee-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Marquee track — static by default on wide screens */
+.usp-marquee-track {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Hide duplicate items when static */
+.usp-marquee-track [aria-hidden="true"] {
+  display: none;
+}
+
+/* Animated marquee below 1296px */
+@media (max-width: 1295px) {
+  .usp-marquee-track {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    width: max-content;
+    animation: usp-scroll 30s linear infinite;
+  }
+
+  .usp-marquee-track:hover {
+    animation-play-state: paused;
+  }
+
+  .usp-marquee-track [aria-hidden="true"] {
+    display: flex;
+  }
+}
+
+@keyframes usp-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-25%); }
+}
+
+/* USP item — padding-right acts as gap so both halves are exactly equal width */
+.usp-item {
+  min-width: 240px;
+  padding-right: 2rem;
+}
+
+/* Icon */
+.usp-section img {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+/* Text */
+.usp-section p {
+  margin: 0;
+  white-space: normal;
+}
+
+/* Color schemes */
+.usp-section.green {
+  background-color: var(--IBF-green);
+  color: white;
+}
+
+.usp-section.cream {
+  background-color: var(--IBF-cream);
+  color: var(--IBF-green);
+}
+
+.usp-section.cream p {
+  color: var(--IBF-green);
+}
+
+/* Reduced motion — static fallback */
+@media (prefers-reduced-motion: reduce) {
+  .usp-marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    padding: 0 1rem;
+  }
+}

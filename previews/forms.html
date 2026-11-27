@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Forms preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_forms.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Label</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Font size: 16px</div>
+    <div class="p-spec-line">Font: Noto Sans - Regular</div>
+    <div class="p-spec-line">Color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">Space below label: 8px</div>
+  </div>
+  <form>
+    <label>Company name</label>
+  </form>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Text field</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Font size: 16px</div>
+    <div class="p-spec-line">Padding: 16px top/bottom - 24px left/right</div>
+    <div class="p-spec-line">Border radius: 4px</div>
+    <div class="p-spec-line">Width: 100%</div>
+    <div class="p-spec-group">Focus (click into the field)</div>
+    <div class="p-spec-line">Border: 1px solid #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+  </div>
+  <form>
+    <div class="hs-form-field">
+      <label>Email</label>
+      <input type="email" placeholder="buyer@floristshop.com">
+    </div>
+  </form>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Text area</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Font size: 16px</div>
+    <div class="p-spec-line">Padding: 16px top/bottom - 24px left/right</div>
+    <div class="p-spec-line">Border radius: 4px</div>
+    <div class="p-spec-line">Width: 100% (can be resized taller, not wider)</div>
+    <div class="p-spec-group">Focus (click into the field)</div>
+    <div class="p-spec-line">Border: 1px solid #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+  </div>
+  <form>
+    <div class="hs-form-field">
+      <label>Message</label>
+      <textarea rows="3" placeholder="Tell us what you're looking for"></textarea>
+    </div>
+  </form>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Field with an error</div>
+    <div class="p-spec-group">Field</div>
+    <div class="p-spec-line">Border: #EF6B51 <button class="p-copy-btn" data-copy="#EF6B51">Copy</button></div>
+    <div class="p-spec-group">Error message</div>
+    <div class="p-spec-line">Font size: 0.8rem (12.8px)</div>
+    <div class="p-spec-line">Color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Space above message: 5.6px</div>
+    <div class="p-spec-group">Required star (*)</div>
+    <div class="p-spec-line">Color #EF6B51 <button class="p-copy-btn" data-copy="#EF6B51">Copy</button></div>
+  </div>
+  <form>
+    <div class="hs-form-field">
+      <label>Email <span class="hs-form-required">*</span></label>
+      <input type="email" class="hs-input invalid error" value="not-an-email">
+      <div class="hs-error-msg">Please enter a valid email address.</div>
+    </div>
+  </form>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Checkbox</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Space between box and text: 8px</div>
+    <div class="p-spec-line">Text: same as label (16px, #0C331F)</div>
+    <div class="p-spec-line">Clickable cursor on the box</div>
+  </div>
+  <form>
+    <div class="legal-consent-container hs-form-booleancheckbox-display">
+      <input type="checkbox" id="c2"><label for="c2">I agree to the terms</label>
+    </div>
+  </form>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Two fields side by side</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Space between fields: 16px</div>
+    <div class="p-spec-line">On screens 636px wide or smaller the fields stack on top of each other</div>
+  </div>
+  <form>
+    <div class="form-columns-2">
+      <div class="hs-form-field">
+        <label>First name</label>
+        <input type="text" placeholder="Jane">
+      </div>
+      <div class="hs-form-field">
+        <label>Last name</label>
+        <input type="text" placeholder="Doe">
+      </div>
+    </div>
+  </form>
+</div>
+
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

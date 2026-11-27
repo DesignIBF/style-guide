@@ -1,0 +1,877 @@
+/* ==========================================================================
+   iBuyFlowers Style Guide styles.
+   - `sg-*`  : the guide pages themselves (sidebar, headings, preview frames).
+   - `p-*`   : the labels, spec lines and example boxes inside the preview
+               frames in previews/. Always loaded after the theme CSS.
+   ========================================================================== */
+
+:root {
+  --sg-bg: #faf9f7;
+  --sg-panel: #ffffff;
+  --sg-border: #e4e0da;
+  --sg-text: #1c2b23;
+  --sg-text-muted: #7a746c;
+  --sg-accent: #e01983;
+  --sg-accent-dark: #b3166a;
+  --sg-green: #0c331f;
+  --sg-radius: 10px;
+  --sg-sidebar-w: 220px;
+  --sg-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body.sg-body {
+  font-family: var(--sg-font);
+  background: var(--sg-bg);
+  color: var(--sg-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+p {
+  line-height: 1.5;
+}
+
+/* ---------- Layout shell ---------- */
+
+.sg-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sg-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--sg-sidebar-w);
+  background: var(--sg-panel);
+  border-right: 1px solid var(--sg-border);
+  overflow-y: auto;
+  padding: 1.5rem 1rem 3rem;
+  z-index: 20;
+}
+
+.sg-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0 0.5rem 1.25rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--sg-border);
+}
+
+.sg-brand-mark {
+  font-weight: 700;
+  color: var(--sg-accent);
+  font-size: 1.05rem;
+}
+
+.sg-brand-sub {
+  font-size: 1rem;
+  color: var(--sg-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.sg-nav-group {
+  margin-bottom: 1.5rem;
+}
+
+.sg-nav-title {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sg-text-muted);
+  padding: 0 0.5rem;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.sg-nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sg-nav-link {
+  display: block;
+  padding: 0.5rem 0.6rem;
+  border-radius: 6px;
+  color: var(--sg-text);
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sg-nav-link:hover {
+  background: #f5eef1;
+}
+
+.sg-nav-link.active {
+  background: var(--sg-accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.sg-main {
+  margin-left: var(--sg-sidebar-w);
+  flex: 1;
+  min-width: 0;
+  padding: 2.5rem 2rem 6rem;
+  max-width: 1800px;
+}
+
+/* ---------- Mobile nav toggle ---------- */
+
+.sg-nav-toggle {
+  display: none;
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 30;
+  background: var(--sg-green);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .sg-nav-toggle {
+    display: block;
+  }
+
+  .sg-sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    box-shadow: 8px 0 24px rgba(0, 0, 0, 0.12);
+  }
+
+  .sg-sidebar.sg-open {
+    transform: translateX(0);
+  }
+
+  .sg-main {
+    margin-left: 0;
+    padding: 5rem 1.25rem 5rem;
+  }
+}
+
+/* ---------- Page / section headers ---------- */
+
+.sg-page-header {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--sg-border);
+}
+
+.sg-eyebrow {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sg-accent);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.sg-page-header h1 {
+  font-size: 2rem;
+  color: var(--sg-green);
+}
+
+.sg-page-header p {
+  color: var(--sg-text-muted);
+  max-width: 60ch;
+  margin: 0;
+}
+
+.sg-section {
+  margin-bottom: 3.5rem;
+  scroll-margin-top: 1.5rem;
+}
+
+.sg-section h2 {
+  font-size: 1.3rem;
+  color: var(--sg-green);
+  margin: 0 0 0.35rem;
+}
+
+.sg-section-desc {
+  color: var(--sg-text-muted);
+  font-size: 1rem;
+  margin: 0 0 1rem;
+  max-width: 70ch;
+
+}
+
+.sg-source-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 1rem;
+  color: var(--sg-text-muted);
+  background: #f1efeb;
+  border: 1px solid var(--sg-border);
+  padding: 0.2rem 0.55rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}
+
+.sg-source-tag::before {
+  content: '\1F4C4';
+  font-size: 1rem;
+}
+
+/* ---------- Preview frame ---------- */
+
+.sg-frame-wrap {
+  border: 1px solid var(--sg-border);
+  border-radius: var(--sg-radius);
+  overflow: hidden;
+  background: #fff;
+}
+
+.sg-frame-wrap iframe {
+  display: block;
+  width: 100%;
+  border: none;
+  background: #fff;
+}
+
+/* ---------- Cards / grids for overview ---------- */
+
+.sg-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.sg-cat-card {
+  display: block;
+  padding: 1.25rem;
+  border: 1px solid var(--sg-border);
+  border-radius: var(--sg-radius);
+  background: var(--sg-panel);
+  text-decoration: none;
+  color: var(--sg-text);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.sg-cat-card:hover {
+  border-color: var(--sg-accent);
+  transform: translateY(-2px);
+}
+
+.sg-cat-card .sg-cat-icon {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.sg-cat-card h3 {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+  color: var(--sg-green);
+}
+
+.sg-cat-card p {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--sg-text-muted);
+}
+
+.sg-var-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.sg-var-table th,
+.sg-var-table td {
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--sg-border);
+}
+
+.sg-var-table th {
+  color: var(--sg-text-muted);
+  text-transform: uppercase;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.sg-var-table code {
+  font-family: 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 1rem;
+  color: var(--sg-accent-dark);
+}
+
+.sg-footer-note {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--sg-border);
+  font-size: 1rem;
+  color: var(--sg-text-muted);
+}
+
+/* Shared styling for the standalone preview fragments in style-guide/previews/.
+   Scoped under .p-preview-body so these rules can't leak into the shell
+   pages (index/colors/buttons/forms.html) that also load this file. */
+
+body.p-preview-body {
+  margin: 0;
+  padding: 1.75rem;
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: var(--IBF-green);
+  height: fit-content;
+}
+
+body.p-preview-body.p-with-theme-font {
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.p-row {
+  margin-bottom: 2rem;
+  padding: 2rem;
+  border: 1px solid var(--sg-border);
+  border-radius: 5px;
+}
+
+/* Desktop / mobile side-by-side pairing */
+.p-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.p-pair .p-row {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .p-pair {
+    grid-template-columns: 1fr;
+  }
+}
+
+.p-dark {
+  background: var(--IBF-green);
+  padding: 1.25rem;
+  border-radius: 10px;
+}
+
+.p-cream {
+  background: var(--IBF-cream);
+  padding: 1.25rem;
+  border-radius: 10px;
+}
+
+/* Multi-line font spec block above a preview example */
+.p-spec {
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.p-spec-title {
+  font-weight: 700;
+  color: #1c2b23;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  /* letter-spacing: 0.04em; */
+  margin-bottom: 0.35rem;
+}
+
+.p-spec-group {
+  font-weight: 700;
+  color: #1c2b23;
+  margin-top: 0.5rem;
+}
+
+.p-spec-line {
+  color: #7a746c;
+  margin-bottom: 0.2rem;
+  display: flex;
+  /* flex-direction: row; */
+  gap: .5rem;
+  align-items: center;
+  min-height: 32px;
+}
+
+.p-copy-btn {
+  /* margin-left: 0.5rem; */
+  position: relative;
+  font-size: 1rem;
+  padding: 0.15rem 0.5rem;
+  border: 1px solid #e4e0da;
+  border-radius: 5px;
+  background: #fff;
+  color: #7a746c;
+  cursor: pointer;
+  font-family: inherit;
+  width: fit-content;
+}
+
+.p-copy-btn:hover {
+  border-color: #e01983;
+  color: #e01983;
+}
+
+/* Small tooltip showing exactly what will be copied, built straight off
+   the existing [data-copy] attribute — nothing duplicated. */
+.p-copy-btn[data-copy]::after {
+  content: "Copy " attr(data-copy);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1c2b23;
+  color: #fff;
+  font-size: 1rem;
+  white-space: nowrap;
+  padding: 0.3rem 0.55rem;
+  border-radius: 5px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  z-index: 5;
+}
+
+.p-copy-btn[data-copy]:hover::after {
+  opacity: 1;
+}
+
+.p-copy-btn.p-copied {
+  border-color: #0c331f;
+  color: #0c331f;
+}
+
+/* Colors preview */
+
+.p-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.p-swatch {
+  border: 1px solid #e4e0da;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.p-swatch-color {
+  aspect-ratio: 1/1;
+}
+
+.p-swatch-meta {
+  padding: 1rem;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.p-swatch-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: block;
+}
+
+.p-swatch-value {
+  font-size: 1rem;
+  color: #7a746c;
+  font-family: 'SF Mono', Menlo, Consolas, monospace;
+  display: flex;
+  /* justify-content: space-between; */
+  gap:.5rem;
+  align-items: center;
+}
+
+.p-swatch-color--dark-pink { background: var(--IBF-dark-pink); }
+.p-swatch-color--pink { background: var(--IBF-pink); }
+.p-swatch-color--light-pink { background: var(--IBF-light-pink); }
+.p-swatch-color--extra-light-pink { background: var(--IBF-extra-light-pink); }
+.p-swatch-color--dark-grey { background: var(--IBF-dark-grey); }
+.p-swatch-color--medium-grey { background: var(--IBF-medium-grey); }
+.p-swatch-color--grey { background: var(--IBF-grey); }
+.p-swatch-color--green { background: var(--IBF-green); }
+.p-swatch-color--medium-green { background: var(--IBF-medium-green); }
+.p-swatch-color--light-green { background: var(--IBF-light-green); }
+.p-swatch-color--dark-cream { background: var(--IBF-dark-cream); }
+.p-swatch-color--cream { background: var(--IBF-cream); }
+.p-swatch-color--white { background: var(--IBF-white); border-bottom: 1px solid #e4e0da; }
+
+/* Forms preview */
+
+/* Cards preview: width a card would have inside the real grid.
+   Desktop: 4 per row (about 312px). Mobile: 2 per row (about 165px). */
+.p-card-box {
+  width: 100%;
+  max-width: 312px;
+}
+
+.p-row--mobile .p-card-box {
+  max-width: 165px;
+}
+
+.p-card-box--wide {
+  max-width: 410px;
+}
+
+.p-row--mobile .p-card-box--wide {
+  max-width: 343px;
+}
+
+.p-pill-line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sg-guide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-left: 1.25rem;
+  max-width: 70ch;
+  line-height: 1.5;
+}
+
+/* Cards layout demos: narrower boxes that use the same column counts and
+   gaps as the real breakpoints in components/_cards.css (856px and 526px),
+   so each layout can be shown at full preview width. */
+.p-demo-tablet {
+  max-width: 704px;
+}
+
+.p-demo-phone {
+  max-width: 343px;
+}
+
+.p-demo-tablet .grid-container {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.p-demo-phone .grid-container {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+/* Side scroll is sized to the whole page on the real site; here it fits its box. */
+.p-demo-flex .side-scroll {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dashed outlines show which parts are flex areas. */
+.p-outline .text-container,
+.p-outline .flex-row,
+.p-outline .flex-column {
+  outline: 1px dashed var(--IBF-pink);
+  outline-offset: 2px;
+}
+
+.p-outline .product-card-new {
+  outline: 1px dashed var(--IBF-green);
+  outline-offset: 4px;
+}
+
+/* Flower colors (--flower-*) */
+.p-swatch-color--flower-white { background: var(--flower-white); border-bottom: 1px solid #e4e0da; }
+.p-swatch-color--flower-pink { background: var(--flower-pink); }
+.p-swatch-color--flower-red { background: var(--flower-red); }
+.p-swatch-color--flower-purple { background: var(--flower-purple); }
+.p-swatch-color--flower-blue { background: var(--flower-blue); }
+.p-swatch-color--flower-yellow { background: var(--flower-yellow); }
+.p-swatch-color--flower-orange { background: var(--flower-orange); }
+.p-swatch-color--flower-green { background: var(--flower-green); }
+.p-swatch-color--flower-mixed { background: var(--flower-mixed); }
+.p-swatch-color--flower-cream { background: var(--flower-cream); border-bottom: 1px solid #e4e0da; }
+.p-swatch-color--flower-burgundy { background: var(--flower-burgundy); }
+.p-swatch-color--flower-peach { background: var(--flower-peach); }
+.p-swatch-color--flower-brown { background: var(--flower-brown); }
+
+/* Guide-only test: stops the small gap under the inline image, so the round
+   image container of the Category card is an exact circle (not a slight oval). */
+.category-card .img-container img {
+  display: block;
+}
+
+/* Banners preview */
+.p-example-label {
+  font-weight: 700;
+  color: #1c2b23;
+  margin: 1rem 0 0.5rem;
+}
+
+.p-banner-box {
+  width: 100%;
+  max-width: 416px;
+}
+
+.p-row--mobile .p-banner-box {
+  max-width: 343px;
+}
+
+/* Phone-sized box for the full-width banners. The rules below use the same
+   values as the real mobile rules in main.css, _banners.css and _typography.css
+   (those only switch on when the whole window is narrow). */
+.p-mobile-frame {
+  max-width: 375px;
+  border: 1px solid #e4e0da;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.p-mobile-frame .bg-image {
+  background: none !important;
+}
+
+.p-mobile-frame .hidden-image {
+  display: block;
+  width: calc(100% + 2rem);
+  margin: -2rem -1rem 0;
+  border-radius: 0 !important;
+  aspect-ratio: 16/9;
+  position: relative;
+  max-height: 250px;
+}
+
+.p-mobile-frame section {
+  padding: 2rem 1rem !important;
+}
+
+.p-mobile-frame .spotlight-banner {
+  min-height: 0;
+}
+
+.p-mobile-frame h1 { font-size: 32px; }
+.p-mobile-frame h2 { font-size: 24px; }
+.p-mobile-frame .subheader { font-size: 18px; }
+
+.p-mobile-frame #spotlight-banner-regular-image > .container {
+  flex-direction: column-reverse;
+}
+
+.p-row--mobile .banner-card {
+  min-height: 150px;
+}
+
+.p-row--mobile .banner-card h3 { font-size: 24px; }
+.p-row--mobile .banner-card .subheader { font-size: 18px; }
+
+/* Header preview: boxes the size of a tablet and a phone. The rules below use
+   the same values as the real rules in components/_header.css at 747px and 637px
+   (those only switch on when the whole window is narrow). */
+.p-header-tablet {
+  max-width: 700px;
+}
+
+.p-header-tablet,
+.p-header-mobile {
+  border: 1px solid #e4e0da;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.p-header-mobile {
+  max-width: 375px;
+}
+
+.p-header-tablet .ibf-search-desktop,
+.p-header-mobile .ibf-search-desktop {
+  display: none;
+}
+
+.p-header-tablet .ibf-header-search-row,
+.p-header-mobile .ibf-header-search-row {
+  display: flex;
+}
+
+.p-header-tablet .ibf-search-group,
+.p-header-mobile .ibf-search-group {
+  max-width: unset;
+}
+
+.p-header-tablet .ibf-header-top,
+.p-header-tablet .ibf-header-search-row,
+.p-header-mobile .ibf-header-top,
+.p-header-mobile .ibf-header-search-row {
+  padding: 1rem;
+}
+
+.p-header-tablet .ibf-header-bottom {
+  padding: 1rem 1.5rem 0 1.5rem;
+}
+
+.p-header-tablet .ibf-header-search,
+.p-header-mobile .ibf-header-search {
+  border: 1px solid var(--IBF-medium-grey);
+  border-radius: 5rem;
+}
+
+.p-header-tablet .ibf-header-nav,
+.p-header-mobile .ibf-header-nav {
+  gap: 1.25rem;
+}
+
+.p-header-mobile .ibf-header-bottom {
+  display: none;
+}
+
+.p-header-mobile .menu-toggle {
+  display: flex;
+  color: inherit;
+}
+
+/* Buttons get less padding at 637px and smaller (rule in elements/_buttons.css) */
+.p-header-mobile .btn {
+  padding: 0.75em 1.25em;
+}
+
+/* Open menu shown right under the header instead of covering the whole window. */
+.p-header-open .ibf-header-nav-mobile {
+  display: flex !important;
+  position: static;
+  height: auto;
+  width: 100%;
+}
+
+/* Footer preview boxes (same values as the real rules at 1076px, 767px and 636px) */
+.p-footer-tablet {
+  max-width: 900px;
+}
+
+.p-footer-tablet .ibf-footer-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.p-footer-mobile {
+  max-width: 375px;
+}
+
+.p-footer-mobile .ibf-footer {
+  padding: 2rem 1rem 1rem;
+}
+
+.p-footer-mobile .ibf-footer-grid {
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.p-footer-mobile .ibf-footer-bottom {
+  flex-direction: column;
+  text-align: center;
+}
+
+.p-footer-mobile h3 {
+  font-size: 24px;
+}
+
+/* Desktop footer always shows 5 columns here (real rule: wider than 1076px). */
+.p-footer-desktop .ibf-footer-grid {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+/* On the live site the logo shrinks on narrow screens; the copied CSS keeps it
+   at full size, so the guide lets it shrink in the phone box. */
+.p-header-mobile .ibf-header-left {
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+/* FAQ preview: phone box (same values as the real rule at 966px and the mobile heading size) */
+.p-faq-mobile .faq-wrap {
+  flex-wrap: wrap;
+}
+
+.p-faq-mobile h3 {
+  font-size: 24px;
+}
+
+/* USP preview: the standing-still bars fill their box edge to edge, so they switch
+   to scrolling at the real cutoff (1296px wide) like on the real site. */
+.p-usp-bleed {
+  margin-left: -2rem;
+  margin-right: -2rem;
+}
+
+.p-row:has(.p-usp-bleed) {
+  overflow: hidden;
+}
+
+/* The scrolling example always scrolls, no matter how wide the preview is. */
+.p-usp-marquee {
+  max-width: 720px;
+}
+
+.p-usp-marquee .usp-marquee-track {
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  width: max-content;
+  animation: usp-scroll 30s linear infinite;
+}
+
+.p-usp-marquee .usp-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.p-usp-marquee .usp-marquee-track [aria-hidden="true"] {
+  display: flex;
+}
+
+/* Blog preview: phone box (same values as the real rules at 636px and 600px) */
+.p-blog-mobile #blog-body .container {
+  padding: 0 1rem;
+}
+
+.p-blog-mobile .about-author-sec {
+  display: flex;
+  flex-direction: column;
+}
+
+.p-blog-mobile h3 {
+  font-size: 24px;
+}
+
+.p-blog-mobile #postContent .img-wrapper--portrait {
+  padding: 0 40px;
+}
+
+.p-blog-mobile #postContent .img-wrapper--portrait img {
+  max-height: 400px;
+}
+
+/* Search suggestions preview: the dropdown floats under the search bar, so the
+   box gets extra room below to show it. */
+.p-search-demo {
+  position: relative;
+}
+
+.p-search-demo-wrap .ibf-header-top {
+  padding-bottom: 380px;
+}

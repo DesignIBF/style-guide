@@ -1,0 +1,665 @@
+.grid-container {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 0 auto;
+  max-width: 1296px;
+  width: 100%;
+  align-items: stretch;
+}
+
+@media (max-width: 856px) {
+  .grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .grid-container a:last-of-type, 
+  .grid-container a:nth-of-type(7) {
+    display: none;
+  }
+}
+
+@media (max-width: 526px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: .75rem;
+  }
+  .grid-container a:last-of-type, 
+  .grid-container a:nth-of-type(7) {
+    display: flex;
+  }
+}
+
+.blog-card:hover,
+.city-card-new:hover,
+.content-card-new:hover ,
+.farm-card-new:hover,
+.product-card-new:hover,
+.flower-card-new:hover,
+.states-card-new:hover {
+  border: 1px solid var(--IBF-green);
+}
+
+
+
+/* -------------------------------------------------------- */
+/* states card */
+/* -------------------------------------------------------- */
+
+.states-card-new {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border: 1px solid var(--IBF-medium-grey);
+  border-radius: 0.5em;
+
+  overflow: hidden;
+  background: white;
+}
+
+.states-card-new .img-container {
+  overflow: hidden;
+  border-radius: 0;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.states-card-new .img-container img {
+  width: 102%;
+  /* object-position: right; */
+}
+
+.states-card-new .text-container {
+  padding: 1em;
+}
+
+/* -------------------------------------------------------- */
+/* states card */
+/* -------------------------------------------------------- */
+
+/* -------------------------------------------------------- */
+/* city card */
+/* -------------------------------------------------------- */
+
+.city-card-new {
+  width: 100%;
+  height: 100%;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  
+  border: 1px solid var(--IBF-medium-grey);
+  border-radius: 0.5em;
+  
+  overflow: hidden;
+  background: white;
+  
+  transition: 0.3s ease;
+  }
+  
+.city-card-new .text-container {
+  padding: 1em;
+}
+    
+.city-card-new:hover {
+  border: 1px solid var(--IBF-green);
+}
+
+/* -------------------------------------------------------- */
+/* city card */
+/* -------------------------------------------------------- */
+      
+/* -------------------------------------------------------- */
+/* farm card */
+/* -------------------------------------------------------- */
+
+.farm-card-new {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border: 1px solid var(--IBF-medium-grey);
+  border-radius: 0.5em;
+
+  overflow: hidden;
+  background: white;
+}
+
+.farm-card-new .img-container {
+  overflow: hidden;
+  border-radius: 0;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.farm-card-new .img-container img {
+  width: 102%;
+  /* object-position: right; */
+}
+
+.farm-card-new .text-container {
+  padding: 1em;
+}
+
+/* -------------------------------------------------------- */
+/* farm card */
+/* -------------------------------------------------------- */
+
+/* -------------------------------------------------------- */
+/* content card CURRENTLY UNUSED */
+/* -------------------------------------------------------- */
+
+.content-card-new {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border: 1px solid var(--IBF-medium-grey);
+  border-radius: 0.5em;
+
+  overflow: hidden;
+  background: white;
+
+  /* max-width: var(--col-3); */
+  /* min-width: var(--col-2); */
+}
+
+.content-card-new .img-container {
+  overflow: hidden;
+  border-radius: 0;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.content-card-new .img-container img {
+  width: 102%;
+  mix-blend-mode: multiply;
+  /* opacity: 0.7; */
+}
+
+.content-card-new .text-container {
+  padding: 1em;
+}
+
+/* -------------------------------------------------------- */
+/* content card */
+/* -------------------------------------------------------- */
+
+/* -------------------------------------------------------- */
+/* flower card */
+/* -------------------------------------------------------- */
+
+.flower-card-new {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border-radius: 0.5em;
+
+  overflow: hidden;
+  background: white;
+
+  border: 1px solid var(--IBF-medium-grey);
+  padding: 1em;
+  gap: 0.5rem;
+}
+
+.flower-card-new .img-container {
+  overflow: hidden;
+  border-radius: 0.5em;
+  /* White behind the image so the card background doesn't tint it */
+  background-color: #fff;
+  isolation: isolate;
+}
+
+/* Light grey overlay on the image, independent of the card color */
+.flower-card-new .img-container::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.05);
+  pointer-events: none;
+}
+
+/* Keep words whole in the description row; the pill wraps below instead of breaking mid-word.
+   (body's overflow-wrap: break-word lets flex items shrink below a word's width) */
+.flower-card-new p.description,
+.product-card-new p.description:not(.availability-text):not(.price-note) {
+  overflow-wrap: normal;
+  word-break: normal;
+  white-space: nowrap;
+}
+
+.flower-card-new .text-container > .flex-row,
+.product-card-new .text-container > .flex-row {
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 0.25rem;
+}
+
+.flower-card-new .img-container img {
+  width: 102%;
+  background-color: white;
+  /* mix-blend-mode: multiply; */
+}
+
+
+/* -------------------------------------------------------- */
+/* flower card */
+/* -------------------------------------------------------- */
+
+/* -------------------------------------------------------- */
+/* product card */
+/* -------------------------------------------------------- */
+
+.product-card-new {
+  position: relative;
+
+  padding: 1em;
+
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+
+  border-radius: 0.5em;
+  border: 1px solid var(--IBF-medium-grey);
+  background-color: white;
+  /* max-width: var(--col-3); */
+  /* min-width: var(--col-2); */
+}
+
+.product-card-new .img-container {
+  overflow: hidden;
+  border-radius: 0.5em;
+  display: flex;
+  justify-content: center;
+}
+
+.product-card-new h4 {
+  text-align: left;
+}
+
+.product-card-new:hover p.price-note {
+  color: var(--IBF-green);
+}
+
+/* Grey background color on the cards */
+.product-card-new .img-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.05);
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (max-width: 767px) {
+  .product-card-new {
+    padding: 0.75em;
+  }
+}
+
+
+/* -------------------------------------------------------- */
+/* product card */
+/* -------------------------------------------------------- */
+
+/* -------------------------------------------------------- */
+/* Employee card — Polaroid style */
+/* -------------------------------------------------------- */
+.grid-container-team {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 2rem;
+  margin: 0 auto;
+  max-width: 1296px;
+  width: 100%;
+  align-items: start;
+}
+
+@media (max-width: 1186px) {
+  .grid-container-team {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem 1.5rem;
+  }
+}
+
+@media (max-width: 746px) {
+  .grid-container-team {
+    grid-template-columns: 1fr;
+    gap: 1rem 0;
+  }
+}
+
+.employee-card-new {
+  position: relative;
+
+  padding: 1.5rem;
+
+  width: 100%;
+  height: 100%;
+  
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  
+  border-radius:1rem;
+  border: none;
+  background-color: white;
+  box-shadow: 4px 6px 18px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Alternating slight rotations for the polaroid feel */
+
+.employee-card-new:hover {
+  box-shadow: 8px 14px 32px rgba(0, 0, 0, 0.18);
+  z-index: 2;
+  cursor: default;
+}
+
+.employee-card-new .img-container {
+  overflow: hidden;
+  border-radius: .5rem;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  background: rgba(0, 0, 0, 0.05);
+  aspect-ratio: 1/1;
+}
+
+.employee-card-new .img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Always show full text — override global 2-line clamp */
+.employee-card-new .text-container p {
+  display: block;
+  overflow: visible;
+}
+
+/* Hide description from text area */
+.employee-card-new .text-container p.small {
+  display: none;
+}
+
+/* Hover overlay — covers full card */
+.employee-card-new .card-overlay {
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 3;
+}
+
+.employee-card-new .card-overlay p {
+  color: white;
+  display: block;
+  overflow: visible;
+}
+
+.employee-card-new:hover .card-overlay {
+  opacity: 1;
+}
+
+/* Cycling overlay colors — all support white text */
+.employee-card-new:nth-child(4n+1) .card-overlay { background-color: rgba(224, 25, 131, 0.9); }
+.employee-card-new:nth-child(4n+2) .card-overlay { background-color: rgba(12, 51, 31, 0.9); }
+.employee-card-new:nth-child(4n+3) .card-overlay { background-color: rgba(179, 22, 106, 0.9); }
+.employee-card-new:nth-child(4n+4) .card-overlay { background-color: rgba(54, 92, 84, 0.9); }
+
+/* -------------------------------------------------------- */
+/* Employee card — Polaroid style */
+/* -------------------------------------------------------- */
+
+/* -------------------------------------------------------- */
+/* Employee cards — rotating/dynamic (employees-cards-dynamic.module) */
+/* -------------------------------------------------------- */
+
+/* Fade & slide in effect */
+.employee-card {
+  min-width: 160px;
+  max-width: var(--col-2);
+  opacity: 0;
+  transform: translateY(0px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.employee-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pagination-dots {
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+.pagination-dots button {
+  width: 1rem;
+  padding: 1rem !important;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--IBF-light-pink);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.pagination-dots button.active {
+  background-color: var(--IBF-pink); /* active dot color */
+}
+
+@media (max-width: 636px) {
+  .pagination-dots {
+    display: none !important;
+  }
+}
+
+/* -------------------------------------------------------- */
+/* Employee cards — rotating/dynamic */
+/* -------------------------------------------------------- */
+
+/* -------------------------------------------------------- */
+/* blog card */
+/* -------------------------------------------------------- */
+
+.blog-card {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border: 1px solid var(--IBF-medium-grey);
+  border-radius: 0.5em;
+
+  overflow: hidden;
+  background: white;
+
+}
+
+.blog-card .img-container {
+  overflow: hidden;
+  border-radius: 0;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.blog-card .img-container img {
+  width: 102%;
+  /* object-position: right; */
+}
+
+.blog-card .text-container {
+  padding: 1em;
+}
+
+/* -------------------------------------------------------- */
+/* blog card */
+/* -------------------------------------------------------- */
+.text-container {
+  transition: .3s;
+}
+
+/* Text gets cutof nicely after 2 lines in cards */
+ .text-container p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-clamp: 2;
+  overflow: hidden;}
+/* Text gets cutof nicely after 2 lines in cards */
+
+.text-container p.product-title {
+  padding-bottom: .05rem;
+}
+
+
+
+@media (max-width: 767px) {
+  .flower-card-new {
+    padding: 0.75em;
+  }
+}
+
+/* -------------------------------------------------------- */
+/* Category cards ----------------------------------------- */
+/* -------------------------------------------------------- */
+
+/* Category card hover effects */
+a.category-card:hover p.small,
+a.category-card:hover p.extraSmall {
+  text-decoration: underline;
+  opacity: 0.5;
+}
+
+.category-card {
+  min-width: 160px;
+  max-width: var(--col-2);
+}
+
+.min-category-card {
+  min-width: 119px;
+}
+
+@media (max-width: 767px) {
+  .category-card {
+    min-width: var(--col-1-25);
+  }
+}
+
+/* -------------------------------------------------------- */
+/* Disable cards ------------------------------------------ */
+/* -------------------------------------------------------- */
+.no-click {
+  pointer-events: none;
+  cursor: default;
+  opacity: 0.9;
+}
+
+/* -------------------------------------------------------- */
+/* Sales Reps cards --------------------------------------- */
+/* -------------------------------------------------------- */
+
+.sales-rep-card {
+  border: 1px solid var(--IBF-medium-grey);
+  border-radius: 0.5rem;
+  display: grid;
+  grid-template-columns: 70% 30%;
+  height: fit-content;
+}
+
+.sales-rep-card .img-container {
+  border-radius: 0rem 0.5rem 0.5rem 0;
+  height: 100%;
+}
+
+.sales-rep-card img {
+  background-color: aliceblue;
+  mix-blend-mode: multiply;
+}
+
+.sales-rep-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.5rem;
+}
+
+@media (max-width: 767px) {
+  .sales-rep-card,
+  .sales-rep-card:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .sales-rep-card .img-container {
+    order: -1;
+  }
+}
+
+/* -------------------------------------------------------- */
+/* color pill (p.description.color-pill[data-color])         */
+/* -------------------------------------------------------- */
+.color-pill[data-color="pink"] { --pill-text: #C2185B; --pill-bg: #F9E3EA; }
+.color-pill[data-color="red"] { --pill-text: #B71C1C; --pill-bg: #F9DCDC; }
+.color-pill[data-color="purple"] { --pill-text: #6A3FA0; --pill-bg: #EBE3F6; }
+.color-pill[data-color="blue"] { --pill-text: #1F5FA8; --pill-bg: #DCE5F1; }
+.color-pill[data-color="yellow"] { --pill-text: #806400; --pill-bg: #F9F2DC; }
+.color-pill[data-color="orange"] { --pill-text: #B34700; --pill-bg: #FAEBDC; }
+.color-pill[data-color="green"] { --pill-text: #256B29; --pill-bg: #DCEADC; }
+.color-pill[data-color="mixed"] { --pill-text: #8E3B8E; --pill-bg: #F1E8F1; }
+.color-pill[data-color="cream"] { --pill-text: #8A6A2F; --pill-bg: #F9F4E6; }
+.color-pill[data-color="burgundy"] { --pill-text: #7B1E3A; --pill-bg: #E5D0D4; }
+.color-pill[data-color="peach"] { --pill-text: #A34A24; --pill-bg: #FAE8DC; }
+.color-pill[data-color="brown"] { --pill-text: #6B4A2B; --pill-bg: #E5DCD0; }
+.color-pill[data-color="white"] { --pill-text: #4A4A4A; --pill-bg: #FFFFFF; --pill-border: var(--IBF-medium-grey); }
+
+/* !important keeps the pill text color on card hover (e.g. .product-card-new:hover p.description) */
+p.description.color-pill:is(
+  [data-color="white"],
+  [data-color="pink"],
+  [data-color="red"],
+  [data-color="purple"],
+  [data-color="blue"],
+  [data-color="yellow"],
+  [data-color="orange"],
+  [data-color="green"],
+  [data-color="mixed"],
+  [data-color="cream"],
+  [data-color="burgundy"],
+  [data-color="peach"],
+  [data-color="brown"]
+) {
+  color: var(--pill-text) !important;
+  background-color: var(--pill-bg);
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  /* transparent unless set (white), so every pill keeps the same height */
+  border: 1px solid var(--pill-border, transparent);
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>System pages preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/elements/_forms.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/templates/_system.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">System pages (login, password, unsubscribe)</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Content box: 700px wide at most, centered</div>
+    <div class="p-spec-line">Padding: 48px top/bottom - 22.4px left/right</div>
+    <div class="p-spec-line">Used for: login page, password-protected pages, email unsubscribe and preferences pages</div>
+    <div class="p-spec-line">Text and fields: same as the rest of the site (see Typography and Forms)</div>
+    <div class="p-spec-line">The "Login" button: a block button with 11.2px space above and below</div>
+    <div class="p-spec-line">"Remember Me" checkbox and the "Forgot your password?" link: the link sits on its own line, 11.2px of space below</div>
+    <div class="p-spec-line">On 404 and 500 error pages the Spotlight banner is used instead (see Banners)</div>
+  </div>
+  <div class="p-example-label">Login page</div>
+<section class="content-wrapper">
+  <div class="systems-page">
+    <h1>Sign in to view this page</h1>
+    <p>This page is only available to people who have been given access.</p>
+    <div class="form-container">
+      <form>
+        <div class="hs-form-field"><label for="sys-email-login">Email</label><input type="email" id="sys-email-login"></div>
+        <div class="hs-form-field"><label for="sys-pass-login">Password</label><input type="password" id="sys-pass-login" class="password-prompt"></div>
+        <input type="checkbox" id="hs-login-widget-remember"><label for="hs-login-widget-remember">Remember Me</label>
+        <a id="hs_login_reset" href="#">Forgot your password?</a>
+        <input type="submit" value="Login">
+      </form>
+    </div>
+    <div><p>Having trouble? <a href="#">Contact the admin</a>.</p></div>
+  </div>
+</section>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Success message</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Background #CDE3CC (light green) <button class="p-copy-btn" data-copy="#CDE3CC">Copy</button></div>
+    <div class="p-spec-line">Border: 1.5px solid #4F7D24 (dark green) <button class="p-copy-btn" data-copy="#4F7D24">Copy</button></div>
+    <div class="p-spec-line">Text color #4F7D24 (dark green) <button class="p-copy-btn" data-copy="#4F7D24">Copy</button></div>
+    <div class="p-spec-line">Radius 6px, padding 1.6px top/bottom - 11.2px left/right, 22.4px of space above and below, full width</div>
+  </div>
+  <div class="p-example-label">Message</div>
+<div class="systems-page"><div class="success">Your subscription preferences have been updated.</div></div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Email preferences</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">A choice that cannot be changed is shown at 60% opacity</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">The pointer on a locked choice shows a "not allowed" sign</div>
+  </div>
+  <div class="p-example-label">Preferences</div>
+<div class="systems-page"><form id="email-prefs-form">
+  <div class="item"><input type="checkbox" id="pref1" checked><label for="pref1">Product updates</label></div>
+  <div class="item disabled"><input type="checkbox" id="pref2" disabled><label for="pref2">Order emails (cannot be turned off)</label></div>
+</form></div>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Blog post preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/elements/_forms.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/templates/blog.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Top of a blog post</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Breadcrumb bar: padding 16px top/bottom - 32px left/right, a 0.5px line below #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Breadcrumbs: 14px, links in green, the current page in grey, › between them</div>
+    <div class="p-spec-line">Banner picture: 400px tall, the picture covers the whole banner and is centered</div>
+    <div class="p-spec-line">Text column: 856px wide at most, centered, 32px between blocks, 32px of space on the sides</div>
+    <div class="p-spec-line">Title: Heading 1</div>
+    <div class="p-spec-line">"Posted by ..." line: Heading 3 style</div>
+    <div class="p-spec-line">Date and reading time: normal text (16px), one under the other, 8px between</div>
+    <div class="p-spec-group">Mobile</div>
+    <div class="p-spec-line">Space on the sides of the text: 16px</div>
+    <div class="p-spec-line">Heading sizes are smaller (see Typography)</div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+<div id="blog-body">
+<div class="breadcrumb-container flex-row j-c-center">
+  <nav class="breadcrumbs container max-12 flex-row gap-10">
+    <a href="#">Home</a><span class="divider">›</span><a href="#">Education</a><span class="divider">›</span><a href="#">Blogs</a><span class="divider">›</span><span class="current">What does Farm-Choice Really Mean?</span>
+  </nav>
+</div>
+<div id="banner"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/farm_choice_blog_banner.png" alt="Blog banner" class="blog-banner"></div>
+<main class="container max-8 flex-column gap-2">
+  <article class="flex-column gap-2">
+    <div class="flex-column gap-1">
+      <h1>What does Farm-Choice Really Mean?</h1>
+      <div class="flex-column gap-5">
+        <h3 class="author">Posted by Author name</h3>
+        <span class="blog-post__timestamp">Sep 4, 2026, 9:51:05 AM</span>
+        <span class="reading-minutes">5 minutes to read</span>
+      </div>
+    </div>
+  </article>
+</main>
+</div>
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame p-blog-mobile">
+<div id="blog-body">
+<div class="breadcrumb-container flex-row j-c-center">
+  <nav class="breadcrumbs container max-12 flex-row gap-10">
+    <a href="#">Home</a><span class="divider">›</span><a href="#">Education</a><span class="divider">›</span><a href="#">Blogs</a><span class="divider">›</span><span class="current">What does Farm-Choice Really Mean?</span>
+  </nav>
+</div>
+<div id="banner"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/farm_choice_blog_banner.png" alt="Blog banner" class="blog-banner"></div>
+<main class="container max-8 flex-column gap-2">
+  <article class="flex-column gap-2">
+    <div class="flex-column gap-1">
+      <h1>What does Farm-Choice Really Mean?</h1>
+      <div class="flex-column gap-5">
+        <h3 class="author">Posted by Author name</h3>
+        <span class="blog-post__timestamp">Sep 4, 2026, 9:51:05 AM</span>
+        <span class="reading-minutes">5 minutes to read</span>
+      </div>
+    </div>
+  </article>
+</main>
+</div>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Table of contents box</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Background #F8F6F5 (--IBF-cream) <button class="p-copy-btn" data-copy="#F8F6F5">Copy</button></div>
+    <div class="p-spec-line">Radius: 16px, padding 24px, 32px of space below</div>
+    <div class="p-spec-line">Title: Heading 2, no space above</div>
+    <div class="p-spec-line">Links: one under the other, 16px between, no bullets</div>
+    <div class="p-spec-line">Link color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Link color #B3166A (--IBF-dark-pink) <button class="p-copy-btn" data-copy="#B3166A">Copy</button></div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2"><div id="postContent">
+<div class="TOC">
+  <h2>Table of Contents</h2>
+  <ul>
+    <li><a href="#">How Farm Choice Works</a></li>
+    <li><a href="#">Why is Farm Choice More Affordable?</a></li>
+    <li><a href="#">Why Farm Choice Is a Great Option</a></li>
+    <li><a href="#">When You Should Choose a Specific Variety Instead</a></li>
+    <li><a href="#">Embrace the Flexibility</a></li>
+  </ul>
+</div>
+</div></main>
+</div>
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame p-blog-mobile">
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2"><div id="postContent">
+<div class="TOC">
+  <h2>Table of Contents</h2>
+  <ul>
+    <li><a href="#">How Farm Choice Works</a></li>
+    <li><a href="#">Why is Farm Choice More Affordable?</a></li>
+    <li><a href="#">Why Farm Choice Is a Great Option</a></li>
+    <li><a href="#">When You Should Choose a Specific Variety Instead</a></li>
+    <li><a href="#">Embrace the Flexibility</a></li>
+  </ul>
+</div>
+</div></main>
+</div>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Text, lists, links and pictures in a blog post</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Headings: Heading 2 and Heading 3 with 16px of space above</div>
+    <div class="p-spec-line">Bullet lists (dots) and numbered lists: 24px indent</div>
+    <div class="p-spec-line">Links in the text (no underline) #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Landscape picture (wider than tall): full width, rounded corners (8px), up to 500px tall, cropped to fit</div>
+    <div class="p-spec-line">Other pictures (square or tall): sit in a box with background #F7F0F2 (--IBF-light-pink) <button class="p-copy-btn" data-copy="#F7F0F2">Copy</button></div>
+    <div class="p-spec-line">That box: radius 8px, 100px of space left and right (40px at 600px wide or smaller), picture up to 700px tall (400px at 600px wide or smaller)</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Links: color #B3166A (--IBF-dark-pink) <button class="p-copy-btn" data-copy="#B3166A">Copy</button></div>
+    <div class="p-spec-line">Links are underlined on hover</div>
+    </div>
+  <div class="p-example-label">Desktop</div>
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2"><div id="postContent"><span>
+<h2>How Farm Choice Works</h2>
+<p>When you order a Farm Choice product, you're selecting a broad color or flower type, not an exact variety. For example, if you order a Farm Choice Purple Carnation box, you could receive:</p>
+<ul>
+  <li>Soft lavender carnations</li>
+  <li>Purple mini carnations</li>
+</ul>
+<h3>Why is Farm Choice More Affordable?</h3>
+<p>Read more in our <a href="#">Shipping Policy</a> and in the other articles on this page.</p>
+<ol>
+  <li>First step in a numbered list</li>
+  <li>Second step in a numbered list</li>
+</ol>
+<div class="img-wrapper img-wrapper--landscape"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/flower-care.jpg" alt=""></div>
+<div class="img-wrapper img-wrapper--portrait"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/varieties/Playa_Blanca.jpg" alt=""></div>
+</span></div></main>
+</div>
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame p-blog-mobile p-blog-mobile-600">
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2"><div id="postContent"><span>
+<h2>How Farm Choice Works</h2>
+<p>When you order a Farm Choice product, you're selecting a broad color or flower type, not an exact variety. For example, if you order a Farm Choice Purple Carnation box, you could receive:</p>
+<ul>
+  <li>Soft lavender carnations</li>
+  <li>Purple mini carnations</li>
+</ul>
+<h3>Why is Farm Choice More Affordable?</h3>
+<p>Read more in our <a href="#">Shipping Policy</a> and in the other articles on this page.</p>
+<ol>
+  <li>First step in a numbered list</li>
+  <li>Second step in a numbered list</li>
+</ol>
+<div class="img-wrapper img-wrapper--landscape"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/flower-care.jpg" alt=""></div>
+<div class="img-wrapper img-wrapper--portrait"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/varieties/Playa_Blanca.jpg" alt=""></div>
+</span></div></main>
+</div>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Social links and "About the author" box</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Social icons: 24px, 10px between, next to the text "Check our socials:"</div>
+    <div class="p-spec-line">Icon color #333333 (dark grey) <button class="p-copy-btn" data-copy="#333333">Copy</button></div>
+    <div class="p-spec-line">Author box background #FCF7F8 (pink tint) <button class="p-copy-btn" data-copy="#FCF7F8">Copy</button></div>
+    <div class="p-spec-line">Author box: radius 16px, padding 24px, picture on the left (196px wide at most, radius 8px)</div>
+    <div class="p-spec-line">Name: Heading 3 with no space above, then the text (16px)</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Social icon color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-group">Mobile (636px wide or smaller)</div>
+    <div class="p-spec-line">The picture sits on top and the name and text below (one column)</div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2"><article class="flex-column gap-2">
+<ul class="social-share">
+  Check our socials:
+  <li><a href="#" class="facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"> <path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z" /> </svg></a></li><li><a href="#" class="linkedin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"> <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z" /> </svg></a></li><li><a href="#" class="instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"> <path d="M194.4 211.7a53.3 53.3 0 1 0 59.3 88.7 53.3 53.3 0 1 0 -59.3-88.7zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12c-18.1-7.1-57.6-6.8-83.1-6.5c-4.1 0-7.9 .1-11.2 .1c-3.3 0-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5c-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2c0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2c2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5c4.1 0 7.9-.1 11.2-.1c3.3 0 7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5c6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83c0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83l0 0c-2.7-6.9-6.8-13.1-12-18.4zm-67.1 44.5A82 82 0 1 1 178.4 324.2a82 82 0 1 1 91.1-136.4zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1s2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2s7.6-.4 11.1 1.1s6.5 3.9 8.6 7s3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2s-3.9 3.2-6.2 4.2s-4.8 1.5-7.3 1.5l0 0c-3.8 0-7.5-1.1-10.6-3.2zM448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96zM357 389c-18.7 18.7-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0c-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132c1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0c25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9c-1.3 25.6-7.1 48.3-25.8 67z" /> </svg></a></li><li><a href="#" class="email"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"> <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z" /> </svg></a></li>
+</ul>
+<div class="about-author-sec flex-row gap-15">
+  <div class="span2"><img class="img-fluid max-2" alt="" src="../assets/images/team-image.jpg"></div>
+  <div class="container flex-column gap-5">
+    <h3>Author name</h3>
+    <p class="small">A short text about the author, with a few lines about their experience.</p>
+  </div>
+</div>
+</article></main>
+</div>
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame p-blog-mobile">
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2"><article class="flex-column gap-2">
+<ul class="social-share">
+  Check our socials:
+  <li><a href="#" class="facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"> <path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z" /> </svg></a></li><li><a href="#" class="linkedin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"> <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z" /> </svg></a></li><li><a href="#" class="instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"> <path d="M194.4 211.7a53.3 53.3 0 1 0 59.3 88.7 53.3 53.3 0 1 0 -59.3-88.7zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12c-18.1-7.1-57.6-6.8-83.1-6.5c-4.1 0-7.9 .1-11.2 .1c-3.3 0-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5c-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2c0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2c2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5c4.1 0 7.9-.1 11.2-.1c3.3 0 7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5c6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83c0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83l0 0c-2.7-6.9-6.8-13.1-12-18.4zm-67.1 44.5A82 82 0 1 1 178.4 324.2a82 82 0 1 1 91.1-136.4zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1s2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2s7.6-.4 11.1 1.1s6.5 3.9 8.6 7s3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2s-3.9 3.2-6.2 4.2s-4.8 1.5-7.3 1.5l0 0c-3.8 0-7.5-1.1-10.6-3.2zM448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96zM357 389c-18.7 18.7-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0c-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132c1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0c25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9c-1.3 25.6-7.1 48.3-25.8 67z" /> </svg></a></li><li><a href="#" class="email"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"> <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z" /> </svg></a></li>
+</ul>
+<div class="about-author-sec flex-row gap-15">
+  <div class="span2"><img class="img-fluid max-2" alt="" src="../assets/images/team-image.jpg"></div>
+  <div class="container flex-column gap-5">
+    <h3>Author name</h3>
+    <p class="small">A short text about the author, with a few lines about their experience.</p>
+  </div>
+</div>
+</article></main>
+</div>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Recent posts list</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Title: Heading 2</div>
+    <div class="p-spec-line">Each post: background #F9F9F9 (light grey) <button class="p-copy-btn" data-copy="#F9F9F9">Copy</button></div>
+    <div class="p-spec-line">Each post: radius 8px, padding 16px, 16px between the picture and the text, 16px between posts</div>
+    <div class="p-spec-line">Picture: 150px wide, radius 8px, cropped to fit</div>
+    <div class="p-spec-line">Post title (Heading 3 link): color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">"Posted by" line: small text (16px)</div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2">
+<div class="blog-recent-posts"><div class="content-wrapper">
+  <h2>Recent Posts</h2>
+  <div class="blog-recent-posts__list flex-column gap-1 index-1">
+      <div class="blog-recent-posts__item gap-1">
+        <a class="blog-post__image" href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/farm_choice_blog_banner.png" alt="" class="recent-post-image"></a>
+        <div class="blog-post__content flex-column gap-5">
+          <a href="#"><h3 style="margin: 0">What does Farm-Choice Really Mean?</h3></a>
+          <p class="small" style="margin: 0">Posted by: Author name</p>
+        </div>
+      </div>
+      <div class="blog-recent-posts__item gap-1">
+        <a class="blog-post__image" href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/flower-care-1200w.webp" alt="" class="recent-post-image"></a>
+        <div class="blog-post__content flex-column gap-5">
+          <a href="#"><h3 style="margin: 0">Mastering Flower Care</h3></a>
+          <p class="small" style="margin: 0">Posted by: Author name</p>
+        </div>
+      </div>
+      <div class="blog-recent-posts__item gap-1">
+        <a class="blog-post__image" href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/anita-austvika-s4_c1u9kFTM-unsplash%20(1).jpg" alt="" class="recent-post-image"></a>
+        <div class="blog-post__content flex-column gap-5">
+          <a href="#"><h3 style="margin: 0">Toffee Rose Substitutions Every Wedding Florist Should Know</h3></a>
+          <p class="small" style="margin: 0">Posted by: Author name</p>
+        </div>
+      </div>
+  </div>
+</div></div>
+</main>
+</div>
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame p-blog-mobile">
+<div id="blog-body">
+<main class="container max-8 flex-column gap-2">
+<div class="blog-recent-posts"><div class="content-wrapper">
+  <h2>Recent Posts</h2>
+  <div class="blog-recent-posts__list flex-column gap-1 index-1">
+      <div class="blog-recent-posts__item gap-1">
+        <a class="blog-post__image" href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/farm_choice_blog_banner.png" alt="" class="recent-post-image"></a>
+        <div class="blog-post__content flex-column gap-5">
+          <a href="#"><h3 style="margin: 0">What does Farm-Choice Really Mean?</h3></a>
+          <p class="small" style="margin: 0">Posted by: Author name</p>
+        </div>
+      </div>
+      <div class="blog-recent-posts__item gap-1">
+        <a class="blog-post__image" href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/flower-care-1200w.webp" alt="" class="recent-post-image"></a>
+        <div class="blog-post__content flex-column gap-5">
+          <a href="#"><h3 style="margin: 0">Mastering Flower Care</h3></a>
+          <p class="small" style="margin: 0">Posted by: Author name</p>
+        </div>
+      </div>
+      <div class="blog-recent-posts__item gap-1">
+        <a class="blog-post__image" href="#"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/anita-austvika-s4_c1u9kFTM-unsplash%20(1).jpg" alt="" class="recent-post-image"></a>
+        <div class="blog-post__content flex-column gap-5">
+          <a href="#"><h3 style="margin: 0">Toffee Rose Substitutions Every Wedding Florist Should Know</h3></a>
+          <p class="small" style="margin: 0">Posted by: Author name</p>
+        </div>
+      </div>
+  </div>
+</div></div>
+</main>
+</div>
+  </div>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

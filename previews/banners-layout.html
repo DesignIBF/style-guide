@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Banners in a row preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/components/_banners.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner cards in a 2 x 2 grid (farm banners)</div>
+    <div class="p-spec-group">Desktop</div>
+    <div class="p-spec-line">Layout: grid (display: grid)</div>
+    <div class="p-spec-line">Columns: 2 equal columns, 2 rows</div>
+    <div class="p-spec-line">Space between cards: 24px</div>
+    <div class="p-spec-group">Mobile (767px wide or smaller)</div>
+    <div class="p-spec-line">One column, cards stacked</div>
+    <div class="p-spec-line">Space between cards: 24px</div>
+  </div>
+  <div class="container grid2x2">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="../assets/images/banners/ecuador.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">30+ Farms in</span>
+              <h3>Ecuador</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="../assets/images/banners/colombia.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">20+ Farms in</span>
+              <h3>Colombia</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="../assets/images/banners/united_states.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">55+ Farms in</span>
+              <h3>United States</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="../assets/images/banners/netherlands.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Farms in</span>
+              <h3>The Netherlands</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+
+<div class="p-row p-demo-flex">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner cards in one row that scrolls sideways (flex)</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Layout: flex row (display: flex), one line</div>
+    <div class="p-spec-line">Space between cards: 24px</div>
+    <div class="p-spec-line">Each card is as wide as its box, so 2 to 4 cards share the row evenly</div>
+    <div class="p-spec-line">If the cards do not fit, the row scrolls sideways</div>
+  </div>
+  <div class="banners-container flex-row gap-24px side-scroll">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/flower-care.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Learn About</span>
+              <h3>Flower Care</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/for-florists.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Information</span>
+              <h3>For Florists</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/weddings-and-events.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Get Inspired For</span>
+              <h3>Weddings And Events</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

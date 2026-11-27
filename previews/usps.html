@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>USPs preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/elements/_forms.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/components/_usp.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">USP bar (short selling points with icons)</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Background (cream version) #F8F6F5 (--IBF-cream) <button class="p-copy-btn" data-copy="#F8F6F5">Copy</button></div>
+    <div class="p-spec-line">Bottom line: 2px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Padding: 24px top/bottom</div>
+    <div class="p-spec-line">Each point: icon (48px) on the left, text on the right, at least 240px wide, 32px of space after it</div>
+    <div class="p-spec-line">Text: bold title on top, then a short line. Both 14px</div>
+    <div class="p-spec-line">Text color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">Wider than 1295px: the points stand still, centered in one row</div>
+    <div class="p-spec-group">Green version (class "green")</div>
+    <div class="p-spec-line">Background #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">Text color #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Use the cream icons on it</div>
+    <div class="p-spec-group">Narrower than 1296px</div>
+    <div class="p-spec-line">The points scroll sideways by themselves in a loop (30 seconds per round)</div>
+    <div class="p-spec-line">Hovering over the bar pauses the scrolling</div>
+    <div class="p-spec-line">People who turned on "reduce motion" see the points standing still instead</div>
+  </div>
+  <div class="p-example-label">Cream, standing still (wider than 1295px)</div>
+<section id="usp-section" class="usp-section p-usp-bleed">
+  <div class="usp-marquee-wrapper">
+    <div class="usp-marquee-track">
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Flower_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">9,000+ varieties available</p>
+          <p>Broadest assortment in the U.S.</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Rose_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Directly from 100+ Farms</p>
+          <p>Freshest quality, no middlemen</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Delivery_fast_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Free shipping on Full Boxes</p>
+          <p>Save money, nationwide delivery</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Price_tag_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">No charge until packing week</p>
+          <p>Risk-free orders, pay before ship date</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <div class="p-example-label">Green, standing still (wider than 1295px)</div>
+<section id="usp-section" class="usp-section green p-usp-bleed">
+  <div class="usp-marquee-wrapper">
+    <div class="usp-marquee-track">
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Flower_Cream.png" alt="">
+        <div class="flex-column">
+          <p class="bold">9,000+ varieties available</p>
+          <p>Broadest assortment in the U.S.</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Rose_Cream.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Directly from 100+ Farms</p>
+          <p>Freshest quality, no middlemen</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Delivery_fast_Cream.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Free shipping on Full Boxes</p>
+          <p>Save money, nationwide delivery</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Price_tag_Cream.png" alt="">
+        <div class="flex-column">
+          <p class="bold">No charge until packing week</p>
+          <p>Risk-free orders, pay before ship date</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <div class="p-example-label">Cream, scrolling (narrower than 1296px). Hover to pause</div>
+<section id="usp-section" class="usp-section p-usp-marquee">
+  <div class="usp-marquee-wrapper">
+    <div class="usp-marquee-track">
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Flower_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">9,000+ varieties available</p>
+          <p>Broadest assortment in the U.S.</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Rose_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Directly from 100+ Farms</p>
+          <p>Freshest quality, no middlemen</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Delivery_fast_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Free shipping on Full Boxes</p>
+          <p>Save money, nationwide delivery</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1">
+        <img src="../assets/images/icons/Icons_Price_tag_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">No charge until packing week</p>
+          <p>Risk-free orders, pay before ship date</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Flower_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">9,000+ varieties available</p>
+          <p>Broadest assortment in the U.S.</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Rose_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Directly from 100+ Farms</p>
+          <p>Freshest quality, no middlemen</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Delivery_fast_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Free shipping on Full Boxes</p>
+          <p>Save money, nationwide delivery</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Price_tag_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">No charge until packing week</p>
+          <p>Risk-free orders, pay before ship date</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Flower_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">9,000+ varieties available</p>
+          <p>Broadest assortment in the U.S.</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Rose_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Directly from 100+ Farms</p>
+          <p>Freshest quality, no middlemen</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Delivery_fast_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Free shipping on Full Boxes</p>
+          <p>Save money, nationwide delivery</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Price_tag_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">No charge until packing week</p>
+          <p>Risk-free orders, pay before ship date</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Flower_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">9,000+ varieties available</p>
+          <p>Broadest assortment in the U.S.</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Rose_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Directly from 100+ Farms</p>
+          <p>Freshest quality, no middlemen</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Delivery_fast_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">Free shipping on Full Boxes</p>
+          <p>Save money, nationwide delivery</p>
+        </div>
+      </div>
+      <div class="usp-item flex-row a-i-center gap-1" aria-hidden="true">
+        <img src="../assets/images/icons/Icons_Price_tag_Green.png" alt="">
+        <div class="flex-column">
+          <p class="bold">No charge until packing week</p>
+          <p>Risk-free orders, pay before ship date</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

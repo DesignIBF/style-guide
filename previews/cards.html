@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cards preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/components/_cards.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<style>
+  /* Mobile-column values are the exact numbers from the mobile rules in
+     components/_cards.css and elements/_typography.css, scoped to
+     .p-row--mobile so they only apply to the right-hand card in each pair. */
+  .p-row--mobile p.product-title { font-size: 18px; }
+  .p-row--mobile p.description { font-size: 12px; }
+  .p-row--mobile p.small { font-size: 14px; }
+  .p-row--mobile p.intro { font-size: 18px; }
+  .p-row--mobile h3 { font-size: 24px; }
+  .p-row--mobile .flower-card-new,
+  .p-row--mobile .product-card-new { padding: 0.75em; }
+  .p-row--mobile .sales-rep-card { grid-template-columns: 1fr; }
+  .p-row--mobile .sales-rep-card .img-container { order: -1; }
+  .p-row--mobile .category-card { width: 131px; min-width: 131px; }
+</style>
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-pair">
+  <div class="p-row">
+    <div class="p-spec">
+      <div class="p-spec-title">Card with image: States / Moodboards desktop</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), fills the top of the card</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Title: 22px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-card-box">
+      <a class="states-card-new" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/state-cards/alabama.jpg" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <p class="product-title">Alabama</p>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div class="p-row p-row--mobile">
+    <div class="p-spec">
+      <div class="p-spec-title">Card with image: States / Moodboards mobile</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), fills the top of the card</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Title: 18px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-card-box">
+      <a class="states-card-new" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/state-cards/alabama.jpg" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <p class="product-title">Alabama</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="p-pair">
+  <div class="p-row">
+    <div class="p-spec">
+      <div class="p-spec-title">Card with image: Farm desktop</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), fills the top of the card</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Country line above title: color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+      <div class="p-spec-line">Description: 14px</div>
+      <div class="p-spec-line">Title: 22px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-card-box">
+      <a class="farm-card-new" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/farms/aga.jpg" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <p class="description">Ecuador</p>
+          <p class="product-title">AGA - Agrogana</p>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div class="p-row p-row--mobile">
+    <div class="p-spec">
+      <div class="p-spec-title">Card with image: Farm mobile</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), fills the top of the card</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Country line above title: color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+      <div class="p-spec-line">Description: 12px</div>
+      <div class="p-spec-line">Title: 18px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-card-box">
+      <a class="farm-card-new" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/farms/aga.jpg" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <p class="description">Ecuador</p>
+          <p class="product-title">AGA - Agrogana</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="p-pair">
+  <div class="p-row">
+    <div class="p-spec">
+      <div class="p-spec-title">Card with image: Blog desktop</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), fills the top of the card</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Tag line above title: color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+      <div class="p-spec-line">Description: 14px</div>
+      <div class="p-spec-line">Tag line is cut off with … after 20 characters (one line only)</div>
+      <div class="p-spec-line">Title: 22px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-card-box">
+      <a class="blog-card" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/farm_choice_blog_banner.png" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <div class="container flex-row"><p class="description tag">Education</p></div>
+          <div class="container flex-column gap-5"><p class="product-title">What does Farm-Choice Really Mean?</p></div>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div class="p-row p-row--mobile">
+    <div class="p-spec">
+      <div class="p-spec-title">Card with image: Blog mobile</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), fills the top of the card</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Tag line above title: color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+      <div class="p-spec-line">Description: 12px</div>
+      <div class="p-spec-line">Tag line is cut off with … after 20 characters (one line only)</div>
+      <div class="p-spec-line">Title: 18px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-card-box">
+      <a class="blog-card" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hub/7574663/hubfs/farm_choice_blog_banner.png" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <div class="container flex-row"><p class="description tag">Education</p></div>
+          <div class="container flex-column gap-5"><p class="product-title">What does Farm-Choice Really Mean?</p></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="p-pair">
+  <div class="p-row">
+    <div class="p-spec">
+      <div class="p-spec-title">Text card (Cities / Colors) desktop</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">No image, text only</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Title: 22px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Border color fades in over 0.3 seconds</div>
+    </div>
+    <div class="p-card-box">
+      <a class="city-card-new" href="#">
+        <div class="text-container container flex-column gap-5">
+          <p class="product-title">Pink</p>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div class="p-row p-row--mobile">
+    <div class="p-spec">
+      <div class="p-spec-title">Text card (Cities / Colors) mobile</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">No image, text only</div>
+      <div class="p-spec-line">Text padding: 16px on all sides</div>
+      <div class="p-spec-line">Title: 18px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Border color fades in over 0.3 seconds</div>
+    </div>
+    <div class="p-card-box">
+      <a class="city-card-new" href="#">
+        <div class="text-container container flex-column gap-5">
+          <p class="product-title">Pink</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="p-pair">
+  <div class="p-row">
+    <div class="p-spec">
+      <div class="p-spec-title">Flower / Product card desktop</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Padding: 16px on all sides</div>
+      <div class="p-spec-line">Space between image and text: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), rounded corners (8px), light grey tint (black at 5%)</div>
+      <div class="p-spec-line">Top line: category on the left, color pill on the right (pill colors are on the Colors page)</div>
+      <div class="p-spec-line">Under the title (optional, depends on where the card is used): price, or availability and "View details →"</div>
+      <div class="p-spec-line">Description lines: color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+      <div class="p-spec-line">Description: 14px</div>
+      <div class="p-spec-line">Title: 22px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+      <div class="p-spec-line">"View details →" line (when shown): color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    </div>
+    <div class="p-card-box">
+      <a class="product-card-new" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/varieties/Delphinium_Sky_Waltz_Blue.jpg" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <div class="container flex-row between">
+            <p class="description">Delphinium</p>
+            <p class="description color-pill" data-color="blue">Blue</p>
+          </div>
+          <div class="container flex-column gap-5">
+            <p class="product-title">Sky Waltz Light Blue</p>
+            <p class="description availability-text">Available All Year Round</p>
+            <p class="description price-note">View details →</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div class="p-row p-row--mobile">
+    <div class="p-spec">
+      <div class="p-spec-title">Flower / Product card mobile</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Padding: 12px on all sides</div>
+      <div class="p-spec-line">Space between image and text: 8px</div>
+      <div class="p-spec-line">Image: square (1:1), rounded corners (8px), light grey tint (black at 5%)</div>
+      <div class="p-spec-line">Top line: category on the left, color pill on the right (pill colors are on the Colors page)</div>
+      <div class="p-spec-line">Under the title (optional, depends on where the card is used): price, or availability and "View details →"</div>
+      <div class="p-spec-line">Description lines: color #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+      <div class="p-spec-line">Description: 12px</div>
+      <div class="p-spec-line">Title: 18px (Product title style)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Border: 1px solid #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+      <div class="p-spec-line">"View details →" line (when shown): color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    </div>
+    <div class="p-card-box">
+      <a class="product-card-new" href="#">
+        <div class="img-container img-square"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/varieties/Delphinium_Sky_Waltz_Blue.jpg" alt=""></div>
+        <div class="text-container container flex-column gap-5">
+          <div class="container flex-row between">
+            <p class="description">Delphinium</p>
+            <p class="description color-pill" data-color="blue">Blue</p>
+          </div>
+          <div class="container flex-column gap-5">
+            <p class="product-title">Sky Waltz Light Blue</p>
+            <p class="description availability-text">Available All Year Round</p>
+            <p class="description price-note">View details →</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="p-pair">
+  <div class="p-row">
+    <div class="p-spec">
+      <div class="p-spec-title">Sales rep card desktop</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background: none</div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Desktop: text on the left (70%), image on the right (30%)</div>
+      <div class="p-spec-line">Text padding: 24px on all sides, 8px between lines</div>
+      <div class="p-spec-line">Image background: aliceblue #F0F8FF (the photo blends into it)</div>
+      <div class="p-spec-line">Name: Heading 3 (28px)</div>
+      <div class="p-spec-line">Intro: 20px (Intro style), then body text 16px</div>
+    </div>
+    <div class="p-card-box--wide">
+      <div class="sales-rep-card">
+        <div class="sales-rep-content">
+          <h3>Sales rep name</h3>
+          <p class="intro">A short intro about the sales rep.</p>
+          <p>A few more lines about how the rep can help florists.</p>
+        </div>
+        <div class="img-container"><img src="../assets/images/team-image.jpg" alt=""></div>
+      </div>
+    </div>
+  </div>
+  <div class="p-row p-row--mobile">
+    <div class="p-spec">
+      <div class="p-spec-title">Sales rep card mobile</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">Background: none</div>
+      <div class="p-spec-line">Border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+      <div class="p-spec-line">Border radius: 8px</div>
+      <div class="p-spec-line">Mobile: image on top, text below (one column)</div>
+      <div class="p-spec-line">Text padding: 24px on all sides, 8px between lines</div>
+      <div class="p-spec-line">Image background: aliceblue #F0F8FF (the photo blends into it)</div>
+      <div class="p-spec-line">Name: Heading 3 (24px)</div>
+      <div class="p-spec-line">Intro: 18px (Intro style), then body text 16px</div>
+    </div>
+    <div class="p-card-box--wide">
+      <div class="sales-rep-card">
+        <div class="sales-rep-content">
+          <h3>Sales rep name</h3>
+          <p class="intro">A short intro about the sales rep.</p>
+          <p>A few more lines about how the rep can help florists.</p>
+        </div>
+        <div class="img-container"><img src="../assets/images/team-image.jpg" alt=""></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="p-pair">
+  <div class="p-row">
+    <div class="p-spec">
+      <div class="p-spec-title">Category card desktop</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">No box, no border</div>
+      <div class="p-spec-line">Image: circle (round), 1:1</div>
+      <div class="p-spec-line">Width: 160px minimum, 196px maximum</div>
+      <div class="p-spec-line">Text below the image: centered, 16px (Small paragraph)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Text is underlined and fades to 50%</div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-demo-flex">
+      <div class="container flex-row gap-24px side-scroll">
+      <a class="category-card container categories-card flex-column gap-5 t-center" href="#">
+        <div class="img-container border-100"><img class="img-round" src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/varieties/Playa_Blanca.jpg" alt=""></div>
+        <p class="small">Roses</p>
+      </a>
+      </div>
+    </div>
+  </div>
+  <div class="p-row p-row--mobile">
+    <div class="p-spec">
+      <div class="p-spec-title">Category card mobile</div>
+      <div class="p-spec-group">Normal</div>
+      <div class="p-spec-line">No box, no border</div>
+      <div class="p-spec-line">Image: circle (round), 1:1</div>
+      <div class="p-spec-line">Width: 131px minimum, 196px maximum</div>
+      <div class="p-spec-line">Text below the image: centered, 14px (Small paragraph)</div>
+      <div class="p-spec-group">Hover</div>
+      <div class="p-spec-line">Text is underlined and fades to 50%</div>
+      <div class="p-spec-line">Image zooms in to 110%</div>
+    </div>
+    <div class="p-demo-flex">
+      <div class="container flex-row gap-24px side-scroll">
+      <a class="category-card container categories-card flex-column gap-5 t-center" href="#">
+        <div class="img-container border-100"><img class="img-round" src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/varieties/Playa_Blanca.jpg" alt=""></div>
+        <p class="small">Roses</p>
+      </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Card grid</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Cards per row: 4 on desktop, 3 at 856px wide or smaller, 2 at 526px wide or smaller</div>
+    <div class="p-spec-line">Space between cards: 16px (12px at 526px wide or smaller)</div>
+    <div class="p-spec-line">Maximum width: 1296px</div>
+  </div>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

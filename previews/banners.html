@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Banners preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/components/_banners.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Spotlight banner (big banner at the top of a page)</div>
+    <div class="p-spec-group">Desktop</div>
+    <div class="p-spec-line">Image: covers the whole banner, centered</div>
+    <div class="p-spec-line">Minimum height: 450px</div>
+    <div class="p-spec-line">Padding: 48px top/bottom - 32px left/right</div>
+    <div class="p-spec-line">Text: left side, 416px wide at most</div>
+    <div class="p-spec-line">Order: subheader, Heading 1, paragraph, buttons</div>
+    <div class="p-spec-line">Buttons: Primary, with an optional Tertiary next to it (16px between)</div>
+    <div class="p-spec-group">Mobile</div>
+    <div class="p-spec-line">The image is no longer behind the text. It sits on top as a 16:9 picture, full width, 250px tall at most, no rounded corners</div>
+    <div class="p-spec-line">No minimum height</div>
+    <div class="p-spec-line">Padding: 32px top/bottom - 16px left/right</div>
+    <div class="p-spec-line">Heading 1 is 32px</div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+  <section class="spotlight-banner bg-image" style="background-image: url('https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/home/home.jpg');">
+    <div class="container max-10 flex-column gap-24px">
+      <div class="aspect-ratio-container hidden-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/home/home.jpg" alt=""></div>
+      <div class="spotlight-banner-content container max-4 flex-column a-i-start gap-1">
+        <div class="intro-text-container container flex-column gap-5">
+          <span class="subheader">100+ Trusted Farms. Direct to You.</span>
+          <h1>Fresh Bulk Wholesale Flowers, Delivered Online</h1>
+          <p>iBuyFlowers is the online marketplace where US florists and event planners order fresh wholesale flowers in bulk, direct from farms in Ecuador, Colombia, and the United States.</p>
+        </div>
+        <div class="flex-row gap-1"><a href="#" class="btn btn-primary">Shop Wholesale Flowers</a><a href="#" class="btn btn-tertiary">Learn more</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame">
+  <section class="spotlight-banner bg-image" style="background-image: url('https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/home/home.jpg');">
+    <div class="container max-10 flex-column gap-24px">
+      <div class="aspect-ratio-container hidden-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/home/home.jpg" alt=""></div>
+      <div class="spotlight-banner-content container max-4 flex-column a-i-start gap-1">
+        <div class="intro-text-container container flex-column gap-5">
+          <span class="subheader">100+ Trusted Farms. Direct to You.</span>
+          <h1>Fresh Bulk Wholesale Flowers, Delivered Online</h1>
+          <p>iBuyFlowers is the online marketplace where US florists and event planners order fresh wholesale flowers in bulk, direct from farms in Ecuador, Colombia, and the United States.</p>
+        </div>
+        <div class="flex-row gap-1"><a href="#" class="btn btn-primary">Shop Wholesale Flowers</a></div>
+      </div>
+    </div>
+  </section>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Spotlight banner with white text and dark layer (white-text + gradient-overlay)</div>
+    <div class="p-spec-group">Desktop only</div>
+    <div class="p-spec-line">All text color #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Text shadow: 0 2px 4px, black at 30%</div>
+    <div class="p-spec-line">Dark layer over the image: from the top left (black at 80%) to the bottom right (black at 20%, reached at 75%)</div>
+    <div class="p-spec-line">The Tertiary button turns white: text and border #FFFFFF <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Tertiary button on hover: background #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Tertiary button on hover: text #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-group">Mobile</div>
+    <div class="p-spec-line">No white text and no dark layer. It looks like the normal Spotlight banner</div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+  <section class="spotlight-banner bg-image white-text gradient-overlay" style="background-image: url('https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/farm-banners/farms.jpg');">
+    <div class="container max-10 flex-column gap-24px">
+      <div class="aspect-ratio-container hidden-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/farm-banners/farms.jpg" alt=""></div>
+      <div class="spotlight-banner-content container max-4 flex-column a-i-start gap-1">
+        <div class="intro-text-container container flex-column gap-5">
+          <span class="subheader">Meet Our Partner Farms</span>
+          <h1>Discover Our Flower Farms in Ecuador, Colombia, and the USA</h1>
+          <p>Farm-fresh flowers direct from trusted growers.</p>
+        </div>
+        <div class="flex-row gap-1"><a href="#" class="btn btn-primary">Explore Our Farms</a><a href="#" class="btn btn-tertiary">Learn more</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame">
+  <section class="spotlight-banner bg-image" style="background-image: url('https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/farm-banners/farms.jpg');">
+    <div class="container max-10 flex-column gap-24px">
+      <div class="aspect-ratio-container hidden-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/farm-banners/farms.jpg" alt=""></div>
+      <div class="spotlight-banner-content container max-4 flex-column a-i-start gap-1">
+        <div class="intro-text-container container flex-column gap-5">
+          <span class="subheader">Meet Our Partner Farms</span>
+          <h1>Discover Our Flower Farms in Ecuador, Colombia, and the USA</h1>
+          <p>Farm-fresh flowers direct from trusted growers.</p>
+        </div>
+        <div class="flex-row gap-1"><a href="#" class="btn btn-primary">Explore Our Farms</a></div>
+      </div>
+    </div>
+  </section>
+  </div>
+</div>
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Spotlight banner with a picture next to the text</div>
+    <div class="p-spec-group">Desktop</div>
+    <div class="p-spec-line">Text on the left (416px wide at most), picture on the right, 24px between</div>
+    <div class="p-spec-line">Picture: 16:9, rounded corners (8px), sits next to the text</div>
+    <div class="p-spec-line">Order: subheader, Heading 2, paragraph, one button (usually Secondary, can be changed per page)</div>
+    <div class="p-spec-line">Optional picture credit under the picture (12px, #999999) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+    <div class="p-spec-line">Normal page padding: 64px top/bottom - 32px left/right</div>
+    <div class="p-spec-group">Mobile (636px wide or smaller)</div>
+    <div class="p-spec-line">One column: the picture is on top, the text below</div>
+    <div class="p-spec-line">Padding: 32px top/bottom - 16px left/right</div>
+  </div>
+  <div class="p-example-label">Desktop</div>
+  <section id="spotlight-banner-regular-image" class="module white">
+    <div class="container max-10 flex-row gap-24px">
+      <div class="container max-4 flex-column j-c-center gap-1">
+        <div class="intro-text-container container flex-column a-i-start gap-5">
+          <span class="subheader">Fall Has Arrived</span>
+          <h2 class="">Fresh Fall Flowers, Direct From the Farm</h2>
+          <div class="richtext"><p>Get first access to this season's freshest fall flowers for your arrangements, sourced straight from trusted farms.</p></div>
+        </div>
+        <a href="#" class="btn btn-secondary">View Fall Essentials</a>
+      </div>
+      <div class="container flex-column a-i-end gap-5">
+        <div class="aspect-ratio-container container display-flex">
+          <div class="img-container border-8px"><img class="img-hd" src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/landing-pages/Fall%202026/fall_2026.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame">
+  <section id="spotlight-banner-regular-image" class="module white">
+    <div class="container max-10 flex-row gap-24px">
+      <div class="container max-4 flex-column j-c-center gap-1">
+        <div class="intro-text-container container flex-column a-i-start gap-5">
+          <span class="subheader">Fall Has Arrived</span>
+          <h2 class="">Fresh Fall Flowers, Direct From the Farm</h2>
+          <div class="richtext"><p>Get first access to this season's freshest fall flowers for your arrangements, sourced straight from trusted farms.</p></div>
+        </div>
+        <a href="#" class="btn btn-secondary">View Fall Essentials</a>
+      </div>
+      <div class="container flex-column a-i-end gap-5">
+        <div class="aspect-ratio-container container display-flex">
+          <div class="img-container border-8px"><img class="img-hd" src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/landing-pages/Fall%202026/fall_2026.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+</div>
+
+<div class="p-pair">
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner card, dark (as used on the site) desktop</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Minimum height: 250px (150px on mobile)</div>
+    <div class="p-spec-line">Radius: 8px</div>
+    <div class="p-spec-line">Image: covers the whole card</div>
+    <div class="p-spec-line">Content padding: 16px, 8px between the text and the button</div>
+    <div class="p-spec-line">Text order: subheader, Heading 3</div>
+    <div class="p-spec-line">Layer over the image: black at 25%</div>
+    <div class="p-spec-line">All text color #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Text shadow: 0 2px 4px, black at 50%</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Image zooms in to 105%</div>
+  </div>
+  <div class="p-banner-box">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/flower-care.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Learn About</span>
+              <h3>Flower Care</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+<div class="p-row p-row--mobile">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner card, dark (as used on the site) mobile</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Minimum height: 150px</div>
+    <div class="p-spec-line">Radius: 8px</div>
+    <div class="p-spec-line">Image: covers the whole card</div>
+    <div class="p-spec-line">Content padding: 16px, 8px between the text and the button</div>
+    <div class="p-spec-line">Text order: subheader, Heading 3</div>
+    <div class="p-spec-line">Layer over the image: black at 25%</div>
+    <div class="p-spec-line">All text color #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Text shadow: 0 2px 4px, black at 50%</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Image zooms in to 105%</div>
+  </div>
+  <div class="p-banner-box">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/flower-care.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Learn About</span>
+              <h3>Flower Care</h3>
+            </div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+</div>
+
+<div class="p-pair">
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner card, dark with button desktop</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Minimum height: 250px (150px on mobile)</div>
+    <div class="p-spec-line">Radius: 8px</div>
+    <div class="p-spec-line">Image: covers the whole card</div>
+    <div class="p-spec-line">Content padding: 16px, 8px between the text and the button</div>
+    <div class="p-spec-line">Text order: subheader, Heading 3</div>
+    <div class="p-spec-line">Layer over the image: black at 25%</div>
+    <div class="p-spec-line">All text color #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Text shadow: 0 2px 4px, black at 50%</div>
+    <div class="p-spec-line">Optional button: Quaternary (white), see Buttons</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Image zooms in to 105%</div>
+  </div>
+  <div class="p-banner-box">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/flower-care.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Learn About</span>
+              <h3>Flower Care</h3>
+            </div>
+            <div class="btn btn-quaternary">Learn more</div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+<div class="p-row p-row--mobile">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner card, dark with button mobile</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Minimum height: 150px</div>
+    <div class="p-spec-line">Radius: 8px</div>
+    <div class="p-spec-line">Image: covers the whole card</div>
+    <div class="p-spec-line">Content padding: 16px, 8px between the text and the button</div>
+    <div class="p-spec-line">Text order: subheader, Heading 3</div>
+    <div class="p-spec-line">Layer over the image: black at 25%</div>
+    <div class="p-spec-line">All text color #FFFFFF (white) <button class="p-copy-btn" data-copy="#FFFFFF">Copy</button></div>
+    <div class="p-spec-line">Text shadow: 0 2px 4px, black at 50%</div>
+    <div class="p-spec-line">Optional button: Quaternary (white), see Buttons</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Image zooms in to 105%</div>
+  </div>
+  <div class="p-banner-box">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-dark">
+          <div class="banner-image"><img src="https://7574663.fs1.hubspotusercontent-na1.net/hubfs/7574663/IBF-theme-2025/images/education/flower-care.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Learn About</span>
+              <h3>Flower Care</h3>
+            </div>
+            <div class="btn btn-quaternary">Learn more</div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+</div>
+
+<div class="p-pair">
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner card, light with button desktop</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Minimum height: 250px (150px on mobile)</div>
+    <div class="p-spec-line">Radius: 8px</div>
+    <div class="p-spec-line">Image: covers the whole card</div>
+    <div class="p-spec-line">Content padding: 16px, 8px between the text and the button</div>
+    <div class="p-spec-line">Text order: subheader, Heading 3</div>
+    <div class="p-spec-line">Subheader color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Heading color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">Optional button: Secondary (pink), see Buttons</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Image zooms in to 105%</div>
+  </div>
+  <div class="p-banner-box">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-light">
+          <div class="banner-image"><img src="../assets/images/banners/light-banner.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Information</span>
+              <h3>For Florists</h3>
+            </div>
+            <div class="btn btn-secondary">Learn more</div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+<div class="p-row p-row--mobile">
+  <div class="p-spec">
+    <div class="p-spec-title">Banner card, light with button mobile</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Minimum height: 150px</div>
+    <div class="p-spec-line">Radius: 8px</div>
+    <div class="p-spec-line">Image: covers the whole card</div>
+    <div class="p-spec-line">Content padding: 16px, 8px between the text and the button</div>
+    <div class="p-spec-line">Text order: subheader, Heading 3</div>
+    <div class="p-spec-line">Subheader color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Heading color #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">Optional button: Secondary (pink), see Buttons</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Image zooms in to 105%</div>
+  </div>
+  <div class="p-banner-box">
+      <a href="#" class="banner-link-wrapper">
+        <div class="banner-card banner-light">
+          <div class="banner-image"><img src="../assets/images/banners/light-banner.jpg" alt=""></div>
+          <div class="banner-content">
+            <div class="text-content">
+              <span class="subheader">Information</span>
+              <h3>For Florists</h3>
+            </div>
+            <div class="btn btn-secondary">Learn more</div>
+          </div>
+        </div>
+      </a>
+  </div>
+</div>
+</div>
+
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+</body>
+</html>

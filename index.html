@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iBuyFlowers — Interactive Style Guide</title>
+<link rel="stylesheet" href="assets/guide.css">
+</head>
+<body class="sg-body">
+
+<button class="sg-nav-toggle" type="button">☰ Categories</button>
+
+<div class="sg-shell">
+  <nav class="sg-sidebar">
+    <div class="sg-brand">
+      <span class="sg-brand-mark">iBuyFlowers</span>
+      <span class="sg-brand-sub">Style Guide</span>
+    </div>
+    <div id="sg-sidebar-mount"></div>
+  </nav>
+
+  <main class="sg-main">
+    <header class="sg-page-header">
+      <div class="sg-eyebrow">Introduction</div>
+      <h1>Interactive Style Guide</h1>
+      <p>
+        A live reference for how the iBuyFlowers website looks. Every example uses the real
+        styles from the theme, so you see exactly what visitors see. Pick a page below or
+        use the menu on the left.
+      </p>
+    </header>
+
+    <section class="sg-section">
+      <h2>How to use this guide</h2>
+      <ul class="sg-guide-list">
+        <li>Most examples show a <strong>desktop</strong> and a <strong>mobile</strong> version.</li>
+        <li>Hover over an example to see how it reacts. Click a question in the FAQ to open it.</li>
+        <li>Press <strong>Copy</strong> next to a color to copy its hex code.</li>
+        <li>Colors are shown as a hex code and the name used in the code, for example <code>#E01983 (--IBF-pink)</code>.</li>
+      </ul>
+    </section>
+
+    <section class="sg-section">
+      <h2>Foundations</h2>
+      <p class="sg-section-desc">The colors, widths and text styles everything else is built from.</p>
+      <div class="sg-cat-grid">
+        <a class="sg-cat-card" href="colors.html">
+          <span class="sg-cat-icon">🎨</span>
+          <h3>Colors</h3>
+          <p>Brand colors, flower colors and the colored pills.</p>
+        </a>
+        <a class="sg-cat-card" href="columns.html">
+          <span class="sg-cat-icon">📐</span>
+          <h3>Columns</h3>
+          <p>The width scale used to size content.</p>
+        </a>
+        <a class="sg-cat-card" href="typography.html">
+          <span class="sg-cat-icon">🔤</span>
+          <h3>Typography</h3>
+          <p>Headings, text, quotes and links, on desktop and mobile.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="sg-section">
+      <h2>Elements</h2>
+      <p class="sg-section-desc">The small building blocks.</p>
+      <div class="sg-cat-grid">
+        <a class="sg-cat-card" href="buttons.html">
+          <span class="sg-cat-icon">🔘</span>
+          <h3>Buttons</h3>
+          <p>Every button style with its hover state.</p>
+        </a>
+        <a class="sg-cat-card" href="forms.html">
+          <span class="sg-cat-icon">📝</span>
+          <h3>Forms</h3>
+          <p>Fields, labels, errors and checkboxes.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="sg-section">
+      <h2>Components</h2>
+      <p class="sg-section-desc">Bigger parts of a page.</p>
+      <div class="sg-cat-grid">
+        <a class="sg-cat-card" href="cards.html">
+          <span class="sg-cat-icon">🗂️</span>
+          <h3>Cards</h3>
+          <p>Every card type and how cards sit in a row.</p>
+        </a>
+        <a class="sg-cat-card" href="banners.html">
+          <span class="sg-cat-icon">🖼️</span>
+          <h3>Banners</h3>
+          <p>Spotlight banners and banner cards.</p>
+        </a>
+        <a class="sg-cat-card" href="header-footer.html">
+          <span class="sg-cat-icon">🧭</span>
+          <h3>Header & Footer</h3>
+          <p>The menu at the top and the links at the bottom.</p>
+        </a>
+        <a class="sg-cat-card" href="faq.html">
+          <span class="sg-cat-icon">❓</span>
+          <h3>FAQ</h3>
+          <p>Question and answer boxes.</p>
+        </a>
+        <a class="sg-cat-card" href="usps.html">
+          <span class="sg-cat-icon">✅</span>
+          <h3>USPs</h3>
+          <p>The bar with short selling points.</p>
+        </a>
+        <a class="sg-cat-card" href="blog.html">
+          <span class="sg-cat-icon">📰</span>
+          <h3>Blog post</h3>
+          <p>The parts of a blog article.</p>
+        </a>
+        <a class="sg-cat-card" href="search-results.html">
+          <span class="sg-cat-icon">🔎</span>
+          <h3>Search results</h3>
+          <p>The results page and the search dropdown.</p>
+        </a>
+        <a class="sg-cat-card" href="system-pages.html">
+          <span class="sg-cat-icon">🔐</span>
+          <h3>System pages</h3>
+          <p>Login, password and email pages.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="sg-section">
+      <h2>For developers: how this guide is built</h2>
+      <p class="sg-section-desc">
+        Each page embeds live preview frames from <code>previews/</code>. The frames load a working
+        copy of the theme CSS in <code>css/</code>, copied from <code>ibf-theme-2025/src/css</code>.
+        The theme stays the source of truth. When it changes, copy the changed files into
+        <code>css/</code> again (same folder structure) and the previews update.
+      </p>
+    </section>
+
+    <div class="sg-footer-note">
+      Source of truth: <code>ibf-theme-2025/src/css</code>. Working copy used by this guide: <code>style-guide/css</code>.
+    </div>
+  </main>
+</div>
+
+<script src="assets/nav.js"></script>
+<script src="assets/guide.js"></script>
+</body>
+</html>

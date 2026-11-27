@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FAQ preview</title>
+<link rel="stylesheet" href="../css/generic/_reset.css">
+<link rel="stylesheet" href="../css/settings/_variables.css">
+<link rel="stylesheet" href="../css/elements/_typography.css">
+<link rel="stylesheet" href="../css/elements/_buttons.css">
+<link rel="stylesheet" href="../css/elements/_forms.css">
+<link rel="stylesheet" href="../css/utilities/_utilities.css">
+<link rel="stylesheet" href="../css/components/_faq.css">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body class="p-preview-body p-with-theme-font">
+
+<div class="p-row">
+  <div class="p-spec">
+    <div class="p-spec-title">FAQ section</div>
+    <div class="p-spec-group">Normal</div>
+    <div class="p-spec-line">Section background: Light pink (see Colors), normal page padding</div>
+    <div class="p-spec-line">Left side: subheader, Heading 2, paragraph and a Primary button, 416px wide at most</div>
+    <div class="p-spec-line">Right side: up to 5 questions, one under the other, 16px between</div>
+    <div class="p-spec-line">24px between the left and the right side</div>
+    <div class="p-spec-line">Question box: background white at 50%</div>
+    <div class="p-spec-line">Question box border: 1px solid #D9D9D9 (--IBF-medium-grey) <button class="p-copy-btn" data-copy="#D9D9D9">Copy</button></div>
+    <div class="p-spec-line">Question box: radius 8px, padding 24px</div>
+    <div class="p-spec-line">Question: Heading 3 style, with a round arrow button (40px) on the right</div>
+    <div class="p-spec-line">Arrow circle #F6F2F0 (cream) <button class="p-copy-btn" data-copy="#F6F2F0">Copy</button></div>
+    <div class="p-spec-line">Arrow #0C331F (--IBF-green) <button class="p-copy-btn" data-copy="#0C331F">Copy</button></div>
+    <div class="p-spec-line">The answer is hidden until the question is clicked</div>
+    <div class="p-spec-group">Hover</div>
+    <div class="p-spec-line">Question box border: 1px solid #999999 (--IBF-dark-grey) <button class="p-copy-btn" data-copy="#999999">Copy</button></div>
+    <div class="p-spec-line">Arrow #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">The pointer becomes a hand (the whole box is clickable)</div>
+    <div class="p-spec-group">Open (click a question)</div>
+    <div class="p-spec-line">Arrow #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">The arrow flips upside down (0.3 seconds)</div>
+    <div class="p-spec-line">The answer slides open, 8px under the question</div>
+    <div class="p-spec-line">Answer text: 16px paragraph</div>
+    <div class="p-spec-line">Link in the answer (underlined): color #E01983 (--IBF-pink) <button class="p-copy-btn" data-copy="#E01983">Copy</button></div>
+    <div class="p-spec-line">Link in the answer on hover #B3166A (--IBF-dark-pink) <button class="p-copy-btn" data-copy="#B3166A">Copy</button></div>
+    <div class="p-spec-group">Mobile (966px wide or smaller)</div>
+    <div class="p-spec-line">The left and right side stack: the intro first, then the questions</div>
+    <div class="p-spec-line">Question: Heading 3 on mobile (24px)</div>
+    <div class="p-spec-line">Page padding: 32px top/bottom - 16px left/right</div>
+  </div>
+  <div class="p-example-label">Click a question to open it</div>
+<section id="faq-section-dynamic" class="module light-pink">
+  <div class="container max-10 flex-row gap-24px faq-wrap">
+    <div class="container max-4 flex-column j-c-start gap-1">
+      <div class="intro-text-container container flex-column a-i-start gap-5">
+        <span class="subheader">Frequently Asked Questions</span>
+        <h2>Your Wholesale Flower Questions, Answered</h2>
+        <p>Find answers to common questions about ordering, shipping, and our wholesale flowers.</p>
+      </div>
+      <a href="#" class="btn btn-primary">Contact Us</a>
+    </div>
+    <div class="faq-container container flex-column gap-1">
+        <div class="faq-item open">
+          <div class="container flex-row between a-i-center" role="button" tabindex="0" aria-expanded="true">
+            <h3>Do I need a business license or resale certificate to buy from iBuyFlowers?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="52" width="52" height="52" rx="26" transform="rotate(90 52 0)" fill="#F6F2F0"></rect><path d="M26 16.6629L26 35.3296L34 27.3296M26 35.3374L18 27.3374" stroke="#0C331F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div class="answer container flex-column gap-5">
+            <p>iBuyFlowers is a B2B online marketplace designed for florists, event planners, and floral businesses. You’ll need a business resale number to create an account and shop. You can sign up for free, connect your business credentials, and then gain access to wholesale pricing and ordering.</p>
+            
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="container flex-row between a-i-center" role="button" tabindex="0" aria-expanded="false">
+            <h3>Do you sell or ship flowers outside the U.S.?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="52" width="52" height="52" rx="26" transform="rotate(90 52 0)" fill="#F6F2F0"></rect><path d="M26 16.6629L26 35.3296L34 27.3296M26 35.3374L18 27.3374" stroke="#0C331F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div class="answer container flex-column gap-5">
+            <p>iBuyFlowers currently ships exclusively within the United States, with flowers shipped directly from our partner farms to ensure they arrive as fresh as possible.</p>
+            
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="container flex-row between a-i-center" role="button" tabindex="0" aria-expanded="false">
+            <h3>How does shipping work and when will I receive my flowers?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="52" width="52" height="52" rx="26" transform="rotate(90 52 0)" fill="#F6F2F0"></rect><path d="M26 16.6629L26 35.3296L34 27.3296M26 35.3374L18 27.3374" stroke="#0C331F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div class="answer container flex-column gap-5">
+            <p>All iBuyFlowers orders are shipped directly from our partner farms via FedEx. After your order is packed, you’ll receive a tracking link so you can follow your shipment.</p>
+            <a href="#">Shipping Policy</a>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+  <div class="p-example-label">Mobile</div>
+  <div class="p-mobile-frame p-faq-mobile">
+<section id="faq-section-dynamic" class="module light-pink">
+  <div class="container max-10 flex-row gap-24px faq-wrap">
+    <div class="container max-4 flex-column j-c-start gap-1">
+      <div class="intro-text-container container flex-column a-i-start gap-5">
+        <span class="subheader">Frequently Asked Questions</span>
+        <h2>Your Wholesale Flower Questions, Answered</h2>
+        <p>Find answers to common questions about ordering, shipping, and our wholesale flowers.</p>
+      </div>
+      <a href="#" class="btn btn-primary">Contact Us</a>
+    </div>
+    <div class="faq-container container flex-column gap-1">
+        <div class="faq-item open">
+          <div class="container flex-row between a-i-center" role="button" tabindex="0" aria-expanded="true">
+            <h3>Do I need a business license or resale certificate to buy from iBuyFlowers?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="52" width="52" height="52" rx="26" transform="rotate(90 52 0)" fill="#F6F2F0"></rect><path d="M26 16.6629L26 35.3296L34 27.3296M26 35.3374L18 27.3374" stroke="#0C331F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div class="answer container flex-column gap-5">
+            <p>iBuyFlowers is a B2B online marketplace designed for florists, event planners, and floral businesses. You’ll need a business resale number to create an account and shop. You can sign up for free, connect your business credentials, and then gain access to wholesale pricing and ordering.</p>
+            
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="container flex-row between a-i-center" role="button" tabindex="0" aria-expanded="false">
+            <h3>Do you sell or ship flowers outside the U.S.?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="52" width="52" height="52" rx="26" transform="rotate(90 52 0)" fill="#F6F2F0"></rect><path d="M26 16.6629L26 35.3296L34 27.3296M26 35.3374L18 27.3374" stroke="#0C331F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div class="answer container flex-column gap-5">
+            <p>iBuyFlowers currently ships exclusively within the United States, with flowers shipped directly from our partner farms to ensure they arrive as fresh as possible.</p>
+            
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="container flex-row between a-i-center" role="button" tabindex="0" aria-expanded="false">
+            <h3>How does shipping work and when will I receive my flowers?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" fill="none"><rect x="52" width="52" height="52" rx="26" transform="rotate(90 52 0)" fill="#F6F2F0"></rect><path d="M26 16.6629L26 35.3296L34 27.3296M26 35.3374L18 27.3374" stroke="#0C331F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <div class="answer container flex-column gap-5">
+            <p>All iBuyFlowers orders are shipped directly from our partner farms via FedEx. After your order is packed, you’ll receive a tracking link so you can follow your shipment.</p>
+            <a href="#">Shipping Policy</a>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+  </div>
+</div>
+
+<script src="preview-resize.js"></script>
+<script src="preview-copy.js"></script>
+<script src="preview-faq.js"></script>
+</body>
+</html>
